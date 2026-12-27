@@ -2,10 +2,10 @@
   "metadata": {
     "mode": "PvE",
     "source": "Tarkov.dev JSON API",
-    "calculatedAt": "2026-12-26T22:25:12.135Z",
+    "calculatedAt": "2026-12-27T01:45:01.636Z",
     "priceUpdatedRange": {
       "oldest": "2026-12-26T04:21:42.000Z",
-      "newest": "2026-12-26T22:18:25.000Z"
+      "newest": "2026-12-27T01:38:27.000Z"
     },
     "assumptions": {
       "hideout": "maximum levels",
@@ -23,23 +23,23 @@
     }
   },
   "counts": {
-    "crafts": 213,
+    "crafts": 243,
     "barters": 856,
     "items": 5779,
-    "calculatedSuccessfully": 192,
-    "incomplete": 21,
+    "calculatedSuccessfully": 193,
+    "incomplete": 50,
     "specialRandom": 0,
     "check": true
   },
   "integrity": {
     "unresolvedStationCrafts": [],
     "missingReferencedItems": [],
-    "referencedUniqueItems": 1202
+    "referencedUniqueItems": 1221
   },
   "acquisitionEngine": {
     "converged": true,
-    "passes": 5,
-    "pricedItems": 4270
+    "passes": 6,
+    "pricedItems": 4268
   },
   "fleaMarket": {
     "name": "FleaMarket",
@@ -167,7 +167,7 @@
               "methodType": "trader",
               "lastLowPrice": 0,
               "avg24hPrice": 0,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "updated": "2026-12-27T01:08:23.000Z"
             }
           ]
         }
@@ -201,7 +201,7 @@
               "methodType": "trader",
               "lastLowPrice": 0,
               "avg24hPrice": 0,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "updated": "2026-12-27T01:08:23.000Z"
             }
           ]
         }
@@ -219,23 +219,23 @@
           "craft": "Bottle of Fierce Hatchling moonshine x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 171810,
-          "saleGross": 190000,
-          "fleaFee": 13609,
-          "netRevenue": 176391,
-          "profit": 4581,
+          "materialCost": 184900,
+          "saleGross": 195000,
+          "fleaFee": 13797,
+          "netRevenue": 181203,
+          "profit": -3697,
           "durationMinutes": 183.33,
-          "profitPerHour": 1499,
+          "profitPerHour": -1210,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "59e3577886f774176a362503",
               "item": "Pack of sugar",
               "count": 2,
-              "unitCost": 60000,
-              "subtotal": 120000,
-              "method": "Hideout craft: Nutrition Unit Lv2",
-              "methodType": "craft",
+              "unitCost": 71000,
+              "subtotal": 142000,
+              "method": "Flea Market",
+              "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
@@ -243,8 +243,8 @@
               "id": "5d1b33a686f7742523398398",
               "item": "Canister with purified water",
               "count": 1,
-              "unitCost": 51810,
-              "subtotal": 51810,
+              "unitCost": 42900,
+              "subtotal": 42900,
               "method": "Hideout craft: Water Collector Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -257,15 +257,15 @@
               "id": "5d1b376e86f774252519444e",
               "item": "Bottle of Fierce Hatchling moonshine",
               "count": 1,
-              "unitPrice": 190000,
-              "gross": 190000,
-              "fee": 13609,
-              "net": 176391,
+              "unitPrice": 195000,
+              "gross": 195000,
+              "fee": 13797,
+              "net": 181203,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 190000,
-              "avg24hPrice": 363996,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 195000,
+              "avg24hPrice": 289087,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         }
@@ -276,23 +276,23 @@
           "craft": "Bottle of Fierce Hatchling moonshine x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 171810,
-          "saleGross": 190000,
-          "fleaFee": 13609,
-          "netRevenue": 176391,
-          "profit": 4581,
+          "materialCost": 184900,
+          "saleGross": 195000,
+          "fleaFee": 13797,
+          "netRevenue": 181203,
+          "profit": -3697,
           "durationMinutes": 183.33,
-          "profitPerHour": 1499,
+          "profitPerHour": -1210,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "59e3577886f774176a362503",
               "item": "Pack of sugar",
               "count": 2,
-              "unitCost": 60000,
-              "subtotal": 120000,
-              "method": "Hideout craft: Nutrition Unit Lv2",
-              "methodType": "craft",
+              "unitCost": 71000,
+              "subtotal": 142000,
+              "method": "Flea Market",
+              "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
@@ -300,8 +300,8 @@
               "id": "5d1b33a686f7742523398398",
               "item": "Canister with purified water",
               "count": 1,
-              "unitCost": 51810,
-              "subtotal": 51810,
+              "unitCost": 42900,
+              "subtotal": 42900,
               "method": "Hideout craft: Water Collector Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -314,15 +314,114 @@
               "id": "5d1b376e86f774252519444e",
               "item": "Bottle of Fierce Hatchling moonshine",
               "count": 1,
-              "unitPrice": 190000,
-              "gross": 190000,
-              "fee": 13609,
-              "net": 176391,
+              "unitPrice": 195000,
+              "gross": 195000,
+              "fee": 13797,
+              "net": 181203,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 190000,
-              "avg24hPrice": 363996,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 195000,
+              "avg24hPrice": 289087,
+              "updated": "2026-12-27T01:08:09.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "station": "Christmas Tree",
+      "scannedCrafts": 30,
+      "successful": 1,
+      "incomplete": 29,
+      "specialRandom": 0,
+      "topProfitPerHour": [
+        {
+          "craftId": "61b9d9deef9a1b5d6a798986",
+          "craft": "Bottle of Dan Jackiel whiskey x1",
+          "stationLevel": 1,
+          "taskUnlock": null,
+          "materialCost": 95000,
+          "saleGross": 22000,
+          "fleaFee": 0,
+          "netRevenue": 22000,
+          "profit": -73000,
+          "durationMinutes": 31.67,
+          "profitPerHour": -138316,
+          "sellTo": "Jaeger",
+          "materials": [
+            {
+              "id": "6937ed118715e9fd1b0f286d",
+              "item": "Tangerine",
+              "count": 1,
+              "unitCost": 95000,
+              "subtotal": 95000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5d403f9186f7743cac3f229b",
+              "item": "Bottle of Dan Jackiel whiskey",
+              "count": 1,
+              "unitPrice": 22000,
+              "gross": 22000,
+              "fee": 0,
+              "net": 22000,
+              "sellTo": "Jaeger",
+              "methodType": "trader",
+              "lastLowPrice": 18500,
+              "avg24hPrice": 31917,
+              "updated": "2026-12-27T01:08:09.000Z"
+            }
+          ]
+        }
+      ],
+      "topProfitPerCraft": [
+        {
+          "craftId": "61b9d9deef9a1b5d6a798986",
+          "craft": "Bottle of Dan Jackiel whiskey x1",
+          "stationLevel": 1,
+          "taskUnlock": null,
+          "materialCost": 95000,
+          "saleGross": 22000,
+          "fleaFee": 0,
+          "netRevenue": 22000,
+          "profit": -73000,
+          "durationMinutes": 31.67,
+          "profitPerHour": -138316,
+          "sellTo": "Jaeger",
+          "materials": [
+            {
+              "id": "6937ed118715e9fd1b0f286d",
+              "item": "Tangerine",
+              "count": 1,
+              "unitCost": 95000,
+              "subtotal": 95000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5d403f9186f7743cac3f229b",
+              "item": "Bottle of Dan Jackiel whiskey",
+              "count": 1,
+              "unitPrice": 22000,
+              "gross": 22000,
+              "fee": 0,
+              "net": 22000,
+              "sellTo": "Jaeger",
+              "methodType": "trader",
+              "lastLowPrice": 18500,
+              "avg24hPrice": 31917,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         }
@@ -340,21 +439,21 @@
           "craft": "TerraGroup Labs access keycard x3",
           "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 200000,
-          "saleGross": 283560,
-          "fleaFee": 20362,
-          "netRevenue": 263198,
-          "profit": 63198,
+          "materialCost": 233333,
+          "saleGross": 282000,
+          "fleaFee": 20306,
+          "netRevenue": 261694,
+          "profit": 28361,
           "durationMinutes": 40,
-          "profitPerHour": 94797,
+          "profitPerHour": 42542,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5c12613b86f7743bbe2c3f76",
               "item": "Intelligence folder",
               "count": 1,
-              "unitCost": 200000,
-              "subtotal": 200000,
+              "unitCost": 233333,
+              "subtotal": 233333,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -373,15 +472,15 @@
               "id": "5c94bbff86f7747ee735c08f",
               "item": "TerraGroup Labs access keycard",
               "count": 3,
-              "unitPrice": 94520,
-              "gross": 283560,
-              "fee": 20362,
-              "net": 263198,
+              "unitPrice": 94000,
+              "gross": 282000,
+              "fee": 20306,
+              "net": 261694,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 94520,
-              "avg24hPrice": 100000,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 94000,
+              "avg24hPrice": 96100,
+              "updated": "2026-12-27T01:18:09.000Z"
             }
           ]
         },
@@ -390,21 +489,21 @@
           "craft": "Topographic survey maps x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 55000,
-          "saleGross": 222222,
-          "fleaFee": 16041,
-          "netRevenue": 206181,
-          "profit": 151181,
+          "materialCost": 78999,
+          "saleGross": 161000,
+          "fleaFee": 10349,
+          "netRevenue": 150651,
+          "profit": 71652,
           "durationMinutes": 120,
-          "profitPerHour": 75591,
+          "profitPerHour": 35826,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "590c621186f774138d11ea29",
               "item": "Secure Flash drive",
               "count": 1,
-              "unitCost": 12000,
-              "subtotal": 12000,
+              "unitCost": 32222,
+              "subtotal": 32222,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -414,8 +513,8 @@
               "id": "590c651286f7741e566b6461",
               "item": "Slim diary",
               "count": 1,
-              "unitCost": 20000,
-              "subtotal": 20000,
+              "unitCost": 29000,
+              "subtotal": 29000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -425,8 +524,8 @@
               "id": "590c645c86f77412b01304d9",
               "item": "Diary",
               "count": 1,
-              "unitCost": 23000,
-              "subtotal": 23000,
+              "unitCost": 17777,
+              "subtotal": 17777,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -439,71 +538,93 @@
               "id": "62a0a124de7ac81993580542",
               "item": "Topographic survey maps",
               "count": 1,
-              "unitPrice": 222222,
-              "gross": 222222,
-              "fee": 16041,
-              "net": 206181,
+              "unitPrice": 161000,
+              "gross": 161000,
+              "fee": 10349,
+              "net": 150651,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 222222,
-              "avg24hPrice": 100852,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 161000,
+              "avg24hPrice": 140672,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
         {
-          "craftId": "67da02e9078f1947650d7bb8",
-          "craft": "TerraGroup \"Blue Folders\" materials x1",
-          "stationLevel": 2,
+          "craftId": "5eeca812c4c989140245ae0c",
+          "craft": "Graphics card x1",
+          "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 572000,
-          "saleGross": 797990,
-          "fleaFee": 54010,
-          "netRevenue": 743980,
-          "profit": 171980,
-          "durationMinutes": 660,
-          "profitPerHour": 15635,
+          "materialCost": 365324,
+          "saleGross": 539420,
+          "fleaFee": 36993,
+          "netRevenue": 502427,
+          "profit": 137103,
+          "durationMinutes": 900,
+          "profitPerHour": 9140,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "590c621186f774138d11ea29",
-              "item": "Secure Flash drive",
+              "id": "590a3b0486f7743954552bdb",
+              "item": "Printed circuit board",
               "count": 2,
-              "unitCost": 12000,
-              "subtotal": 24000,
+              "unitCost": 10000,
+              "subtotal": 20000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "62a0a16d0b9d3c46de5b6e97",
-              "item": "Military flash drive",
-              "count": 1,
-              "unitCost": 73000,
-              "subtotal": 73000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "5c12613b86f7743bbe2c3f76",
-              "item": "Intelligence folder",
+              "id": "573477e124597737dd42e191",
+              "item": "PC CPU",
               "count": 2,
-              "unitCost": 200000,
-              "subtotal": 400000,
+              "unitCost": 13333,
+              "subtotal": 26666,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "61bf7c024770ee6f9c6b8b53",
-              "item": "Secure magnetic tape cassette",
+              "id": "5734779624597737e04bf329",
+              "item": "CPU fan",
+              "count": 2,
+              "unitCost": 16000,
+              "subtotal": 32000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5c05300686f7746dce784e5d",
+              "item": "VPX Flash Storage Module",
               "count": 1,
-              "unitCost": 75000,
-              "subtotal": 75000,
+              "unitCost": 89999,
+              "subtotal": 89999,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "57347baf24597738002c6178",
+              "item": "RAM stick",
+              "count": 1,
+              "unitCost": 18887,
+              "subtotal": 18887,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "6389c70ca33d8c4cdf4932c6",
+              "item": "Electronic components",
+              "count": 4,
+              "unitCost": 44443,
+              "subtotal": 177772,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -512,83 +633,105 @@
           ],
           "tools": [
             {
-              "id": "5c052fb986f7746b2101e909",
-              "item": "UHF RFID Reader",
+              "id": "6389c92d52123d5dd17f8876",
+              "item": "Advanced Electronic Materials textbook",
               "count": 1
             }
           ],
           "outputs": [
             {
-              "id": "6389c8c5dbfd5e4b95197e6b",
-              "item": "TerraGroup \"Blue Folders\" materials",
+              "id": "57347ca924597744596b4e71",
+              "item": "Graphics card",
               "count": 1,
-              "unitPrice": 797990,
-              "gross": 797990,
-              "fee": 54010,
-              "net": 743980,
+              "unitPrice": 539420,
+              "gross": 539420,
+              "fee": 36993,
+              "net": 502427,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 797990,
-              "avg24hPrice": 816701,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 539420,
+              "avg24hPrice": 556067,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         }
       ],
       "topProfitPerCraft": [
         {
-          "craftId": "67da02e9078f1947650d7bb8",
-          "craft": "TerraGroup \"Blue Folders\" materials x1",
-          "stationLevel": 2,
+          "craftId": "5eeca812c4c989140245ae0c",
+          "craft": "Graphics card x1",
+          "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 572000,
-          "saleGross": 797990,
-          "fleaFee": 54010,
-          "netRevenue": 743980,
-          "profit": 171980,
-          "durationMinutes": 660,
-          "profitPerHour": 15635,
+          "materialCost": 365324,
+          "saleGross": 539420,
+          "fleaFee": 36993,
+          "netRevenue": 502427,
+          "profit": 137103,
+          "durationMinutes": 900,
+          "profitPerHour": 9140,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "590c621186f774138d11ea29",
-              "item": "Secure Flash drive",
+              "id": "590a3b0486f7743954552bdb",
+              "item": "Printed circuit board",
               "count": 2,
-              "unitCost": 12000,
-              "subtotal": 24000,
+              "unitCost": 10000,
+              "subtotal": 20000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "62a0a16d0b9d3c46de5b6e97",
-              "item": "Military flash drive",
-              "count": 1,
-              "unitCost": 73000,
-              "subtotal": 73000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "5c12613b86f7743bbe2c3f76",
-              "item": "Intelligence folder",
+              "id": "573477e124597737dd42e191",
+              "item": "PC CPU",
               "count": 2,
-              "unitCost": 200000,
-              "subtotal": 400000,
+              "unitCost": 13333,
+              "subtotal": 26666,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "61bf7c024770ee6f9c6b8b53",
-              "item": "Secure magnetic tape cassette",
+              "id": "5734779624597737e04bf329",
+              "item": "CPU fan",
+              "count": 2,
+              "unitCost": 16000,
+              "subtotal": 32000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5c05300686f7746dce784e5d",
+              "item": "VPX Flash Storage Module",
               "count": 1,
-              "unitCost": 75000,
-              "subtotal": 75000,
+              "unitCost": 89999,
+              "subtotal": 89999,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "57347baf24597738002c6178",
+              "item": "RAM stick",
+              "count": 1,
+              "unitCost": 18887,
+              "subtotal": 18887,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "6389c70ca33d8c4cdf4932c6",
+              "item": "Electronic components",
+              "count": 4,
+              "unitCost": 44443,
+              "subtotal": 177772,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -597,25 +740,25 @@
           ],
           "tools": [
             {
-              "id": "5c052fb986f7746b2101e909",
-              "item": "UHF RFID Reader",
+              "id": "6389c92d52123d5dd17f8876",
+              "item": "Advanced Electronic Materials textbook",
               "count": 1
             }
           ],
           "outputs": [
             {
-              "id": "6389c8c5dbfd5e4b95197e6b",
-              "item": "TerraGroup \"Blue Folders\" materials",
+              "id": "57347ca924597744596b4e71",
+              "item": "Graphics card",
               "count": 1,
-              "unitPrice": 797990,
-              "gross": 797990,
-              "fee": 54010,
-              "net": 743980,
+              "unitPrice": 539420,
+              "gross": 539420,
+              "fee": 36993,
+              "net": 502427,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 797990,
-              "avg24hPrice": 816701,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 539420,
+              "avg24hPrice": 556067,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -624,21 +767,21 @@
           "craft": "Topographic survey maps x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 55000,
-          "saleGross": 222222,
-          "fleaFee": 16041,
-          "netRevenue": 206181,
-          "profit": 151181,
+          "materialCost": 78999,
+          "saleGross": 161000,
+          "fleaFee": 10349,
+          "netRevenue": 150651,
+          "profit": 71652,
           "durationMinutes": 120,
-          "profitPerHour": 75591,
+          "profitPerHour": 35826,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "590c621186f774138d11ea29",
               "item": "Secure Flash drive",
               "count": 1,
-              "unitCost": 12000,
-              "subtotal": 12000,
+              "unitCost": 32222,
+              "subtotal": 32222,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -648,8 +791,8 @@
               "id": "590c651286f7741e566b6461",
               "item": "Slim diary",
               "count": 1,
-              "unitCost": 20000,
-              "subtotal": 20000,
+              "unitCost": 29000,
+              "subtotal": 29000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -659,8 +802,8 @@
               "id": "590c645c86f77412b01304d9",
               "item": "Diary",
               "count": 1,
-              "unitCost": 23000,
-              "subtotal": 23000,
+              "unitCost": 17777,
+              "subtotal": 17777,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -673,15 +816,15 @@
               "id": "62a0a124de7ac81993580542",
               "item": "Topographic survey maps",
               "count": 1,
-              "unitPrice": 222222,
-              "gross": 222222,
-              "fee": 16041,
-              "net": 206181,
+              "unitPrice": 161000,
+              "gross": 161000,
+              "fee": 10349,
+              "net": 150651,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 222222,
-              "avg24hPrice": 100852,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 161000,
+              "avg24hPrice": 140672,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -690,21 +833,21 @@
           "craft": "TerraGroup Labs access keycard x3",
           "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 200000,
-          "saleGross": 283560,
-          "fleaFee": 20362,
-          "netRevenue": 263198,
-          "profit": 63198,
+          "materialCost": 233333,
+          "saleGross": 282000,
+          "fleaFee": 20306,
+          "netRevenue": 261694,
+          "profit": 28361,
           "durationMinutes": 40,
-          "profitPerHour": 94797,
+          "profitPerHour": 42542,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5c12613b86f7743bbe2c3f76",
               "item": "Intelligence folder",
               "count": 1,
-              "unitCost": 200000,
-              "subtotal": 200000,
+              "unitCost": 233333,
+              "subtotal": 233333,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -723,15 +866,15 @@
               "id": "5c94bbff86f7747ee735c08f",
               "item": "TerraGroup Labs access keycard",
               "count": 3,
-              "unitPrice": 94520,
-              "gross": 283560,
-              "fee": 20362,
-              "net": 263198,
+              "unitPrice": 94000,
+              "gross": 282000,
+              "fee": 20306,
+              "net": 261694,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 94520,
-              "avg24hPrice": 100000,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 94000,
+              "avg24hPrice": 96100,
+              "updated": "2026-12-27T01:18:09.000Z"
             }
           ]
         }
@@ -745,63 +888,46 @@
       "specialRandom": 0,
       "topProfitPerHour": [
         {
-          "craftId": "603ce7c5fd70f047f93bee2a",
-          "craft": "6B47 Ratnik-BSh helmet (EMR cover) x1",
+          "craftId": "5d93b91286f77467310ca15d",
+          "craft": "Toilet paper x2",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 24166,
-          "saleGross": 70000,
-          "fleaFee": 4377,
-          "netRevenue": 65623,
-          "profit": 41457,
-          "durationMinutes": 20,
-          "profitPerHour": 124371,
+          "materialCost": 119999,
+          "saleGross": 230000,
+          "fleaFee": 38481,
+          "netRevenue": 191519,
+          "profit": 71520,
+          "durationMinutes": 26,
+          "profitPerHour": 165046,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "5e2af4d286f7746d4159f07a",
-              "item": "Aramid fiber fabric",
+              "id": "577e1c9d2459773cd707c525",
+              "item": "Printer paper",
               "count": 1,
-              "unitCost": 7500,
-              "subtotal": 7500,
-              "method": "Hideout craft: Lavatory Lv1",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "57347c1124597737fb1379e3",
-              "item": "Duct tape",
-              "count": 1,
-              "unitCost": 16666,
-              "subtotal": 16666,
+              "unitCost": 119999,
+              "subtotal": 119999,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             }
           ],
-          "tools": [
-            {
-              "id": "61bf83814088ec1a363d7097",
-              "item": "Sewing kit",
-              "count": 1
-            }
-          ],
+          "tools": [],
           "outputs": [
             {
-              "id": "5aa7cfc0e5b5b00015693143",
-              "item": "6B47 Ratnik-BSh helmet (EMR cover)",
-              "count": 1,
-              "unitPrice": 70000,
-              "gross": 70000,
-              "fee": 4377,
-              "net": 65623,
+              "id": "5c13cef886f774072e618e82",
+              "item": "Toilet paper",
+              "count": 2,
+              "unitPrice": 115000,
+              "gross": 230000,
+              "fee": 38481,
+              "net": 191519,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 70000,
-              "avg24hPrice": 64800,
-              "updated": "2026-12-26T22:08:30.000Z"
+              "lastLowPrice": 115000,
+              "avg24hPrice": 85569,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -810,21 +936,21 @@
           "craft": "Aramid fiber fabric x2",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 15000,
-          "saleGross": 82000,
-          "fleaFee": 7282,
-          "netRevenue": 74718,
-          "profit": 59718,
+          "materialCost": 26997,
+          "saleGross": 90000,
+          "fleaFee": 8423,
+          "netRevenue": 81577,
+          "profit": 54580,
           "durationMinutes": 33.33,
-          "profitPerHour": 107492,
+          "profitPerHour": 98244,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5648a7494bdc2d9d488b4583",
               "item": "PACA Soft Armor",
               "count": 1,
-              "unitCost": 15000,
-              "subtotal": 15000,
+              "unitCost": 26997,
+              "subtotal": 26997,
               "method": "Trader barter: Ragman LL1",
               "methodType": "barter",
               "buyLimit": 3,
@@ -843,15 +969,15 @@
               "id": "5e2af4d286f7746d4159f07a",
               "item": "Aramid fiber fabric",
               "count": 2,
-              "unitPrice": 41000,
-              "gross": 82000,
-              "fee": 7282,
-              "net": 74718,
+              "unitPrice": 45000,
+              "gross": 90000,
+              "fee": 8423,
+              "net": 81577,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 41000,
-              "avg24hPrice": 44324,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 45000,
+              "avg24hPrice": 50044,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -860,21 +986,21 @@
           "craft": "Ripstop fabric x2",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 31090,
-          "saleGross": 98000,
-          "fleaFee": 12412,
-          "netRevenue": 85588,
-          "profit": 54498,
+          "materialCost": 40000,
+          "saleGross": 113332,
+          "fleaFee": 15731,
+          "netRevenue": 97601,
+          "profit": 57601,
           "durationMinutes": 36.67,
-          "profitPerHour": 89179,
+          "profitPerHour": 94256,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "572b7adb24597762ae139821",
               "item": "Scav Vest",
               "count": 1,
-              "unitCost": 31090,
-              "subtotal": 31090,
+              "unitCost": 40000,
+              "subtotal": 40000,
               "method": "Trader barter: Jaeger LL1",
               "methodType": "barter",
               "buyLimit": 10,
@@ -893,117 +1019,61 @@
               "id": "5e2af4a786f7746d3f3c3400",
               "item": "Ripstop fabric",
               "count": 2,
-              "unitPrice": 49000,
-              "gross": 98000,
-              "fee": 12412,
-              "net": 85588,
+              "unitPrice": 56666,
+              "gross": 113332,
+              "fee": 15731,
+              "net": 97601,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 49000,
-              "avg24hPrice": 42381,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 56666,
+              "avg24hPrice": 45810,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         }
       ],
       "topProfitPerCraft": [
         {
-          "craftId": "5df8ffcbaab5f257bd7ff3a8",
-          "craft": "WD-40 (100ml) x2",
-          "stationLevel": 2,
+          "craftId": "5d93b91286f77467310ca15d",
+          "craft": "Toilet paper x2",
+          "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 10000,
-          "saleGross": 79998,
-          "fleaFee": 8013,
-          "netRevenue": 71985,
-          "profit": 61985,
-          "durationMinutes": 150,
-          "profitPerHour": 24794,
+          "materialCost": 119999,
+          "saleGross": 230000,
+          "fleaFee": 38481,
+          "netRevenue": 191519,
+          "profit": 71520,
+          "durationMinutes": 26,
+          "profitPerHour": 165046,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "590c5c9f86f77477c91c36e7",
-              "item": "WD-40 (400ml)",
+              "id": "577e1c9d2459773cd707c525",
+              "item": "Printer paper",
               "count": 1,
-              "unitCost": 10000,
-              "subtotal": 10000,
+              "unitCost": 119999,
+              "subtotal": 119999,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             }
           ],
-          "tools": [
-            {
-              "id": "5d40419286f774318526545f",
-              "item": "Metal cutting scissors",
-              "count": 1
-            }
-          ],
+          "tools": [],
           "outputs": [
             {
-              "id": "590c5bbd86f774785762df04",
-              "item": "WD-40 (100ml)",
+              "id": "5c13cef886f774072e618e82",
+              "item": "Toilet paper",
               "count": 2,
-              "unitPrice": 39999,
-              "gross": 79998,
-              "fee": 8013,
-              "net": 71985,
+              "unitPrice": 115000,
+              "gross": 230000,
+              "fee": 38481,
+              "net": 191519,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 39999,
-              "avg24hPrice": 34596,
-              "updated": "2026-12-26T21:58:28.000Z"
-            }
-          ]
-        },
-        {
-          "craftId": "5ffcaa60f3fdc212a91d552b",
-          "craft": "Aramid fiber fabric x2",
-          "stationLevel": 1,
-          "taskUnlock": null,
-          "materialCost": 15000,
-          "saleGross": 82000,
-          "fleaFee": 7282,
-          "netRevenue": 74718,
-          "profit": 59718,
-          "durationMinutes": 33.33,
-          "profitPerHour": 107492,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "5648a7494bdc2d9d488b4583",
-              "item": "PACA Soft Armor",
-              "count": 1,
-              "unitCost": 15000,
-              "subtotal": 15000,
-              "method": "Trader barter: Ragman LL1",
-              "methodType": "barter",
-              "buyLimit": 3,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [
-            {
-              "id": "544fb5454bdc2df8738b456a",
-              "item": "Leatherman Multitool",
-              "count": 1
-            }
-          ],
-          "outputs": [
-            {
-              "id": "5e2af4d286f7746d4159f07a",
-              "item": "Aramid fiber fabric",
-              "count": 2,
-              "unitPrice": 41000,
-              "gross": 82000,
-              "fee": 7282,
-              "net": 74718,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 41000,
-              "avg24hPrice": 44324,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 115000,
+              "avg24hPrice": 85569,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -1012,21 +1082,21 @@
           "craft": "Ripstop fabric x2",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 31090,
-          "saleGross": 98000,
-          "fleaFee": 12412,
-          "netRevenue": 85588,
-          "profit": 54498,
+          "materialCost": 40000,
+          "saleGross": 113332,
+          "fleaFee": 15731,
+          "netRevenue": 97601,
+          "profit": 57601,
           "durationMinutes": 36.67,
-          "profitPerHour": 89179,
+          "profitPerHour": 94256,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "572b7adb24597762ae139821",
               "item": "Scav Vest",
               "count": 1,
-              "unitCost": 31090,
-              "subtotal": 31090,
+              "unitCost": 40000,
+              "subtotal": 40000,
               "method": "Trader barter: Jaeger LL1",
               "methodType": "barter",
               "buyLimit": 10,
@@ -1045,15 +1115,87 @@
               "id": "5e2af4a786f7746d3f3c3400",
               "item": "Ripstop fabric",
               "count": 2,
-              "unitPrice": 49000,
-              "gross": 98000,
-              "fee": 12412,
-              "net": 85588,
+              "unitPrice": 56666,
+              "gross": 113332,
+              "fee": 15731,
+              "net": 97601,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 49000,
-              "avg24hPrice": 42381,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 56666,
+              "avg24hPrice": 45810,
+              "updated": "2026-12-27T01:38:10.000Z"
+            }
+          ]
+        },
+        {
+          "craftId": "5d8f5ee9de0799001d229ed2",
+          "craft": "Expeditionary fuel tank x1",
+          "stationLevel": 2,
+          "taskUnlock": null,
+          "materialCost": 161290,
+          "saleGross": 238888,
+          "fleaFee": 21515,
+          "netRevenue": 217373,
+          "profit": 56083,
+          "durationMinutes": 62,
+          "profitPerHour": 54274,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "56742c2e4bdc2d95058b456d",
+              "item": "Zibbo lighter",
+              "count": 2,
+              "unitCost": 27500,
+              "subtotal": 55000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "56742c284bdc2d98058b456d",
+              "item": "Crickent lighter",
+              "count": 2,
+              "unitCost": 51000,
+              "subtotal": 102000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5448fee04bdc2dbc018b4567",
+              "item": "Bottle of water (0.6L)",
+              "count": 1,
+              "unitCost": 4290,
+              "subtotal": 4290,
+              "method": "Hideout craft: Nutrition Unit Lv3",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [
+            {
+              "id": "5d1b39a386f774252339976f",
+              "item": "Silicone tube",
+              "count": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "5d1b371186f774253763a656",
+              "item": "Expeditionary fuel tank",
+              "count": 1,
+              "unitPrice": 238888,
+              "gross": 238888,
+              "fee": 21515,
+              "net": 217373,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 238888,
+              "avg24hPrice": 180600,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         }
@@ -1067,102 +1209,25 @@
       "specialRandom": 0,
       "topProfitPerHour": [
         {
-          "craftId": "5ede0502879619077751d00a",
-          "craft": "SJ6 TGLabs combat stimulant injector x2",
-          "stationLevel": 3,
-          "taskUnlock": null,
-          "materialCost": 161727,
-          "saleGross": 380000,
-          "fleaFee": 42083,
-          "netRevenue": 337917,
-          "profit": 176190,
-          "durationMinutes": 85,
-          "profitPerHour": 124369,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "5c0e531286f7747fa54205c2",
-              "item": "SJ1 TGLabs combat stimulant injector",
-              "count": 1,
-              "unitCost": 39000,
-              "subtotal": 39000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "5d1b3a5d86f774252167ba22",
-              "item": "Pile of meds",
-              "count": 2,
-              "unitCost": 15199,
-              "subtotal": 30397,
-              "method": "Hideout craft: Medstation Lv2",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "59e3606886f77417674759a5",
-              "item": "Bottle of saline solution",
-              "count": 1,
-              "unitCost": 70000,
-              "subtotal": 70000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "62a0a043cf4a99369e2624a5",
-              "item": "Bottle of OLOLO Multivitamins",
-              "count": 1,
-              "unitCost": 22330,
-              "subtotal": 22330,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [],
-          "outputs": [
-            {
-              "id": "5c0e531d86f7747fa23f4d42",
-              "item": "SJ6 TGLabs combat stimulant injector",
-              "count": 2,
-              "unitPrice": 190000,
-              "gross": 380000,
-              "fee": 42083,
-              "net": 337917,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 190000,
-              "avg24hPrice": 180881,
-              "updated": "2026-12-26T21:18:12.000Z"
-            }
-          ]
-        },
-        {
           "craftId": "5d8f614c9ea122564c316462",
           "craft": "Propital regenerative stimulant injector x4",
           "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 108796,
-          "saleGross": 277680,
-          "fleaFee": 20647,
-          "netRevenue": 257033,
-          "profit": 148237,
+          "materialCost": 118161,
+          "saleGross": 272000,
+          "fleaFee": 20034,
+          "netRevenue": 251966,
+          "profit": 133805,
           "durationMinutes": 115,
-          "profitPerHour": 77341,
+          "profitPerHour": 69811,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5af0548586f7743a532b7e99",
               "item": "Ibuprofen painkillers",
               "count": 1,
-              "unitCost": 48979,
-              "subtotal": 48979,
+              "unitCost": 50000,
+              "subtotal": 50000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1172,8 +1237,8 @@
               "id": "5751a89d24597722aa0e8db0",
               "item": "Golden Star balm",
               "count": 1,
-              "unitCost": 29420,
-              "subtotal": 29420,
+              "unitCost": 32999,
+              "subtotal": 32999,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1183,8 +1248,8 @@
               "id": "5d1b3a5d86f774252167ba22",
               "item": "Pile of meds",
               "count": 2,
-              "unitCost": 15199,
-              "subtotal": 30397,
+              "unitCost": 17581,
+              "subtotal": 35162,
               "method": "Hideout craft: Medstation Lv2",
               "methodType": "craft",
               "buyLimit": null,
@@ -1197,98 +1262,169 @@
               "id": "5c0e530286f7747fa1419862",
               "item": "Propital regenerative stimulant injector",
               "count": 4,
-              "unitPrice": 69420,
-              "gross": 277680,
-              "fee": 20647,
-              "net": 257033,
+              "unitPrice": 68000,
+              "gross": 272000,
+              "fee": 20034,
+              "net": 251966,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 69420,
-              "avg24hPrice": 70036,
-              "updated": "2026-12-26T21:18:12.000Z"
+              "lastLowPrice": 68000,
+              "avg24hPrice": 69704,
+              "updated": "2026-12-27T01:18:09.000Z"
             }
           ]
         },
         {
-          "craftId": "5eeca8e327ccd70521107fdc",
-          "craft": "Portable defibrillator x1",
-          "stationLevel": 2,
+          "craftId": "5ede0053879619077751cff1",
+          "craft": "Surv12 field surgical kit x1",
+          "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 256110,
-          "saleGross": 640000,
-          "fleaFee": 44672,
-          "netRevenue": 595328,
-          "profit": 339218,
-          "durationMinutes": 315,
-          "profitPerHour": 64613,
+          "materialCost": 98745,
+          "saleGross": 189999,
+          "fleaFee": 14132,
+          "netRevenue": 175867,
+          "profit": 77122,
+          "durationMinutes": 76.67,
+          "profitPerHour": 60356,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "590a391c86f774385a33c404",
-              "item": "Magnet",
-              "count": 2,
-              "unitCost": 55555,
-              "subtotal": 111110,
-              "method": "Hideout craft: Workbench Lv1",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "5c06779c86f77426e00dd782",
-              "item": "Bundle of wires",
+              "id": "5d1b3a5d86f774252167ba22",
+              "item": "Pile of meds",
               "count": 3,
-              "unitCost": 9500,
-              "subtotal": 28500,
-              "method": "Hideout craft: Workbench Lv1",
+              "unitCost": 17581,
+              "subtotal": 52744,
+              "method": "Hideout craft: Medstation Lv2",
               "methodType": "craft",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "5c06782b86f77426df5407d2",
-              "item": "Capacitors",
-              "count": 4,
-              "unitCost": 6625,
-              "subtotal": 26500,
-              "method": "Hideout craft: Workbench Lv1",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "5af0561e86f7745f5f3ad6ac",
-              "item": "Portable Powerbank",
+              "id": "619cc01e0a7c3a1a2731940c",
+              "item": "Medical tools",
               "count": 1,
-              "unitCost": 90000,
-              "subtotal": 90000,
+              "unitCost": 17777,
+              "subtotal": 17777,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5af0454c86f7746bf20992e8",
+              "item": "Aluminum splint",
+              "count": 1,
+              "unitCost": 15725,
+              "subtotal": 15725,
+              "method": "Hideout craft: Medstation Lv2",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5d02778e86f774203e7dedbe",
+              "item": "CMS surgical kit",
+              "count": 1,
+              "unitCost": 12500,
+              "subtotal": 12500,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             }
           ],
-          "tools": [
-            {
-              "id": "590c2e1186f77425357b6124",
-              "item": "Toolset",
-              "count": 1
-            }
-          ],
+          "tools": [],
           "outputs": [
             {
-              "id": "5c052e6986f7746b207bc3c9",
-              "item": "Portable defibrillator",
+              "id": "5d02797c86f774203f38e30a",
+              "item": "Surv12 field surgical kit",
               "count": 1,
-              "unitPrice": 640000,
-              "gross": 640000,
-              "fee": 44672,
-              "net": 595328,
+              "unitPrice": 189999,
+              "gross": 189999,
+              "fee": 14132,
+              "net": 175867,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 640000,
-              "avg24hPrice": 695838,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 189999,
+              "avg24hPrice": 142605,
+              "updated": "2026-12-27T01:18:09.000Z"
+            }
+          ]
+        },
+        {
+          "craftId": "6012ee7e44a0465ee67a58de",
+          "craft": "M.U.L.E. stimulant injector x1",
+          "stationLevel": 2,
+          "taskUnlock": "5c0d1c4cd0928202a02a6f5c",
+          "materialCost": 111797,
+          "saleGross": 222222,
+          "fleaFee": 20772,
+          "netRevenue": 201450,
+          "profit": 89653,
+          "durationMinutes": 91.67,
+          "profitPerHour": 58682,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "5c0e533786f7747fa23f4d47",
+              "item": "Zagustin hemostatic drug injector",
+              "count": 2,
+              "unitCost": 24000,
+              "subtotal": 48000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "544fb3f34bdc2d03748b456a",
+              "item": "Morphine injector",
+              "count": 1,
+              "unitCost": 13000,
+              "subtotal": 13000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5751435d24597720a27126d1",
+              "item": "Can of Max Energy energy drink",
+              "count": 2,
+              "unitCost": 7817,
+              "subtotal": 15635,
+              "method": "Hideout craft: Nutrition Unit Lv1",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5d1b3a5d86f774252167ba22",
+              "item": "Pile of meds",
+              "count": 2,
+              "unitCost": 17581,
+              "subtotal": 35162,
+              "method": "Hideout craft: Medstation Lv2",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5ed51652f6c34d2cc26336a1",
+              "item": "M.U.L.E. stimulant injector",
+              "count": 1,
+              "unitPrice": 222222,
+              "gross": 222222,
+              "fee": 20772,
+              "net": 201450,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 222222,
+              "avg24hPrice": 248004,
+              "updated": "2026-12-27T01:18:09.000Z"
             }
           ]
         }
@@ -1299,23 +1435,23 @@
           "craft": "Portable defibrillator x1",
           "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 256110,
-          "saleGross": 640000,
-          "fleaFee": 44672,
-          "netRevenue": 595328,
-          "profit": 339218,
+          "materialCost": 354376,
+          "saleGross": 698999,
+          "fleaFee": 50642,
+          "netRevenue": 648357,
+          "profit": 293981,
           "durationMinutes": 315,
-          "profitPerHour": 64613,
+          "profitPerHour": 55996,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "590a391c86f774385a33c404",
               "item": "Magnet",
               "count": 2,
-              "unitCost": 55555,
-              "subtotal": 111110,
-              "method": "Hideout craft: Workbench Lv1",
-              "methodType": "craft",
+              "unitCost": 55855,
+              "subtotal": 111710,
+              "method": "Flea Market",
+              "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
@@ -1323,10 +1459,10 @@
               "id": "5c06779c86f77426e00dd782",
               "item": "Bundle of wires",
               "count": 3,
-              "unitCost": 9500,
-              "subtotal": 28500,
-              "method": "Hideout craft: Workbench Lv1",
-              "methodType": "craft",
+              "unitCost": 42000,
+              "subtotal": 126000,
+              "method": "Flea Market",
+              "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
@@ -1334,8 +1470,8 @@
               "id": "5c06782b86f77426df5407d2",
               "item": "Capacitors",
               "count": 4,
-              "unitCost": 6625,
-              "subtotal": 26500,
+              "unitCost": 5556,
+              "subtotal": 22222,
               "method": "Hideout craft: Workbench Lv1",
               "methodType": "craft",
               "buyLimit": null,
@@ -1345,8 +1481,8 @@
               "id": "5af0561e86f7745f5f3ad6ac",
               "item": "Portable Powerbank",
               "count": 1,
-              "unitCost": 90000,
-              "subtotal": 90000,
+              "unitCost": 94444,
+              "subtotal": 94444,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1365,92 +1501,15 @@
               "id": "5c052e6986f7746b207bc3c9",
               "item": "Portable defibrillator",
               "count": 1,
-              "unitPrice": 640000,
-              "gross": 640000,
-              "fee": 44672,
-              "net": 595328,
+              "unitPrice": 698999,
+              "gross": 698999,
+              "fee": 50642,
+              "net": 648357,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 640000,
-              "avg24hPrice": 695838,
-              "updated": "2026-12-26T21:58:28.000Z"
-            }
-          ]
-        },
-        {
-          "craftId": "5ede0502879619077751d00a",
-          "craft": "SJ6 TGLabs combat stimulant injector x2",
-          "stationLevel": 3,
-          "taskUnlock": null,
-          "materialCost": 161727,
-          "saleGross": 380000,
-          "fleaFee": 42083,
-          "netRevenue": 337917,
-          "profit": 176190,
-          "durationMinutes": 85,
-          "profitPerHour": 124369,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "5c0e531286f7747fa54205c2",
-              "item": "SJ1 TGLabs combat stimulant injector",
-              "count": 1,
-              "unitCost": 39000,
-              "subtotal": 39000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "5d1b3a5d86f774252167ba22",
-              "item": "Pile of meds",
-              "count": 2,
-              "unitCost": 15199,
-              "subtotal": 30397,
-              "method": "Hideout craft: Medstation Lv2",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "59e3606886f77417674759a5",
-              "item": "Bottle of saline solution",
-              "count": 1,
-              "unitCost": 70000,
-              "subtotal": 70000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "62a0a043cf4a99369e2624a5",
-              "item": "Bottle of OLOLO Multivitamins",
-              "count": 1,
-              "unitCost": 22330,
-              "subtotal": 22330,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [],
-          "outputs": [
-            {
-              "id": "5c0e531d86f7747fa23f4d42",
-              "item": "SJ6 TGLabs combat stimulant injector",
-              "count": 2,
-              "unitPrice": 190000,
-              "gross": 380000,
-              "fee": 42083,
-              "net": 337917,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 190000,
-              "avg24hPrice": 180881,
-              "updated": "2026-12-26T21:18:12.000Z"
+              "lastLowPrice": 698999,
+              "avg24hPrice": 759391,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -1459,21 +1518,21 @@
           "craft": "Propital regenerative stimulant injector x4",
           "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 108796,
-          "saleGross": 277680,
-          "fleaFee": 20647,
-          "netRevenue": 257033,
-          "profit": 148237,
+          "materialCost": 118161,
+          "saleGross": 272000,
+          "fleaFee": 20034,
+          "netRevenue": 251966,
+          "profit": 133805,
           "durationMinutes": 115,
-          "profitPerHour": 77341,
+          "profitPerHour": 69811,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5af0548586f7743a532b7e99",
               "item": "Ibuprofen painkillers",
               "count": 1,
-              "unitCost": 48979,
-              "subtotal": 48979,
+              "unitCost": 50000,
+              "subtotal": 50000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1483,8 +1542,8 @@
               "id": "5751a89d24597722aa0e8db0",
               "item": "Golden Star balm",
               "count": 1,
-              "unitCost": 29420,
-              "subtotal": 29420,
+              "unitCost": 32999,
+              "subtotal": 32999,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1494,8 +1553,8 @@
               "id": "5d1b3a5d86f774252167ba22",
               "item": "Pile of meds",
               "count": 2,
-              "unitCost": 15199,
-              "subtotal": 30397,
+              "unitCost": 17581,
+              "subtotal": 35162,
               "method": "Hideout craft: Medstation Lv2",
               "methodType": "craft",
               "buyLimit": null,
@@ -1508,15 +1567,92 @@
               "id": "5c0e530286f7747fa1419862",
               "item": "Propital regenerative stimulant injector",
               "count": 4,
-              "unitPrice": 69420,
-              "gross": 277680,
-              "fee": 20647,
-              "net": 257033,
+              "unitPrice": 68000,
+              "gross": 272000,
+              "fee": 20034,
+              "net": 251966,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 69420,
-              "avg24hPrice": 70036,
-              "updated": "2026-12-26T21:18:12.000Z"
+              "lastLowPrice": 68000,
+              "avg24hPrice": 69704,
+              "updated": "2026-12-27T01:18:09.000Z"
+            }
+          ]
+        },
+        {
+          "craftId": "6012ee7e44a0465ee67a58de",
+          "craft": "M.U.L.E. stimulant injector x1",
+          "stationLevel": 2,
+          "taskUnlock": "5c0d1c4cd0928202a02a6f5c",
+          "materialCost": 111797,
+          "saleGross": 222222,
+          "fleaFee": 20772,
+          "netRevenue": 201450,
+          "profit": 89653,
+          "durationMinutes": 91.67,
+          "profitPerHour": 58682,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "5c0e533786f7747fa23f4d47",
+              "item": "Zagustin hemostatic drug injector",
+              "count": 2,
+              "unitCost": 24000,
+              "subtotal": 48000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "544fb3f34bdc2d03748b456a",
+              "item": "Morphine injector",
+              "count": 1,
+              "unitCost": 13000,
+              "subtotal": 13000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5751435d24597720a27126d1",
+              "item": "Can of Max Energy energy drink",
+              "count": 2,
+              "unitCost": 7817,
+              "subtotal": 15635,
+              "method": "Hideout craft: Nutrition Unit Lv1",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5d1b3a5d86f774252167ba22",
+              "item": "Pile of meds",
+              "count": 2,
+              "unitCost": 17581,
+              "subtotal": 35162,
+              "method": "Hideout craft: Medstation Lv2",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5ed51652f6c34d2cc26336a1",
+              "item": "M.U.L.E. stimulant injector",
+              "count": 1,
+              "unitPrice": 222222,
+              "gross": 222222,
+              "fee": 20772,
+              "net": 201450,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 222222,
+              "avg24hPrice": 248004,
+              "updated": "2026-12-27T01:18:09.000Z"
             }
           ]
         }
@@ -1534,21 +1670,21 @@
           "craft": "Bottle of Norvinsky Yadreniy premium kvass (0.6L) x2",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 51784,
-          "saleGross": 900000,
-          "fleaFee": 254631,
-          "netRevenue": 645369,
-          "profit": 593585,
+          "materialCost": 50002,
+          "saleGross": 377776,
+          "fleaFee": 60331,
+          "netRevenue": 317445,
+          "profit": 267443,
           "durationMinutes": 63.33,
-          "profitPerHour": 562344,
+          "profitPerHour": 253367,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5448fee04bdc2dbc018b4567",
               "item": "Bottle of water (0.6L)",
               "count": 2,
-              "unitCost": 5181,
-              "subtotal": 10362,
+              "unitCost": 4290,
+              "subtotal": 8580,
               "method": "Hideout craft: Nutrition Unit Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -1572,65 +1708,15 @@
               "id": "5e8f3423fd7471236e6e3b64",
               "item": "Bottle of Norvinsky Yadreniy premium kvass (0.6L)",
               "count": 2,
-              "unitPrice": 450000,
-              "gross": 900000,
-              "fee": 254631,
-              "net": 645369,
+              "unitPrice": 188888,
+              "gross": 377776,
+              "fee": 60331,
+              "net": 317445,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 450000,
-              "avg24hPrice": 91443,
-              "updated": "2026-12-26T21:08:11.000Z"
-            }
-          ]
-        },
-        {
-          "craftId": "5dc1f4d9e078d303d91b44c7",
-          "craft": "Bottle of water (0.6L) x10",
-          "stationLevel": 3,
-          "taskUnlock": null,
-          "materialCost": 51810,
-          "saleGross": 199000,
-          "fleaFee": 24592,
-          "netRevenue": 174408,
-          "profit": 122598,
-          "durationMinutes": 110.83,
-          "profitPerHour": 66369,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "5d1b33a686f7742523398398",
-              "item": "Canister with purified water",
-              "count": 1,
-              "unitCost": 51810,
-              "subtotal": 51810,
-              "method": "Hideout craft: Water Collector Lv3",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [
-            {
-              "id": "5d1b39a386f774252339976f",
-              "item": "Silicone tube",
-              "count": 1
-            }
-          ],
-          "outputs": [
-            {
-              "id": "5448fee04bdc2dbc018b4567",
-              "item": "Bottle of water (0.6L)",
-              "count": 10,
-              "unitPrice": 19900,
-              "gross": 199000,
-              "fee": 24592,
-              "net": 174408,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 19900,
-              "avg24hPrice": 26401,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 188888,
+              "avg24hPrice": 197266,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         },
@@ -1639,21 +1725,21 @@
           "craft": "Can of Majaica coffee beans x2",
           "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 23960,
-          "saleGross": 73344,
-          "fleaFee": 4843,
-          "netRevenue": 68501,
-          "profit": 44541,
+          "materialCost": 33960,
+          "saleGross": 102222,
+          "fleaFee": 7725,
+          "netRevenue": 94497,
+          "profit": 60537,
           "durationMinutes": 45,
-          "profitPerHour": 59388,
+          "profitPerHour": 80716,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5e54f6af86f7742199090bf3",
               "item": "Can of Dr. Lupo's coffee beans",
               "count": 1,
-              "unitCost": 20000,
-              "subtotal": 20000,
+              "unitCost": 30000,
+              "subtotal": 30000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1677,15 +1763,70 @@
               "id": "5af0484c86f7740f02001f7f",
               "item": "Can of Majaica coffee beans",
               "count": 2,
-              "unitPrice": 36672,
-              "gross": 73344,
-              "fee": 4843,
-              "net": 68501,
+              "unitPrice": 51111,
+              "gross": 102222,
+              "fee": 7725,
+              "net": 94497,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 36672,
-              "avg24hPrice": 58195,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 51111,
+              "avg24hPrice": 53267,
+              "updated": "2026-12-27T01:38:10.000Z"
+            }
+          ]
+        },
+        {
+          "craftId": "5d8a13564ac882218d2085b0",
+          "craft": "Can of condensed milk x3",
+          "stationLevel": 2,
+          "taskUnlock": null,
+          "materialCost": 90999,
+          "saleGross": 216000,
+          "fleaFee": 15156,
+          "netRevenue": 200844,
+          "profit": 109845,
+          "durationMinutes": 81.67,
+          "profitPerHour": 80702,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "59e3577886f774176a362503",
+              "item": "Pack of sugar",
+              "count": 1,
+              "unitCost": 71000,
+              "subtotal": 71000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "575146b724597720a27126d5",
+              "item": "Pack of milk",
+              "count": 1,
+              "unitCost": 19999,
+              "subtotal": 19999,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5734773724597737fd047c14",
+              "item": "Can of condensed milk",
+              "count": 3,
+              "unitPrice": 72000,
+              "gross": 216000,
+              "fee": 15156,
+              "net": 200844,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 72000,
+              "avg24hPrice": 72216,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         }
@@ -1696,21 +1837,21 @@
           "craft": "Bottle of Norvinsky Yadreniy premium kvass (0.6L) x2",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 51784,
-          "saleGross": 900000,
-          "fleaFee": 254631,
-          "netRevenue": 645369,
-          "profit": 593585,
+          "materialCost": 50002,
+          "saleGross": 377776,
+          "fleaFee": 60331,
+          "netRevenue": 317445,
+          "profit": 267443,
           "durationMinutes": 63.33,
-          "profitPerHour": 562344,
+          "profitPerHour": 253367,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5448fee04bdc2dbc018b4567",
               "item": "Bottle of water (0.6L)",
               "count": 2,
-              "unitCost": 5181,
-              "subtotal": 10362,
+              "unitCost": 4290,
+              "subtotal": 8580,
               "method": "Hideout craft: Nutrition Unit Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -1734,15 +1875,15 @@
               "id": "5e8f3423fd7471236e6e3b64",
               "item": "Bottle of Norvinsky Yadreniy premium kvass (0.6L)",
               "count": 2,
-              "unitPrice": 450000,
-              "gross": 900000,
-              "fee": 254631,
-              "net": 645369,
+              "unitPrice": 188888,
+              "gross": 377776,
+              "fee": 60331,
+              "net": 317445,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 450000,
-              "avg24hPrice": 91443,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 188888,
+              "avg24hPrice": 197266,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         },
@@ -1751,21 +1892,21 @@
           "craft": "Bottle of water (0.6L) x10",
           "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 51810,
-          "saleGross": 199000,
-          "fleaFee": 24592,
-          "netRevenue": 174408,
-          "profit": 122598,
+          "materialCost": 42900,
+          "saleGross": 200000,
+          "fleaFee": 24793,
+          "netRevenue": 175207,
+          "profit": 132307,
           "durationMinutes": 110.83,
-          "profitPerHour": 66369,
+          "profitPerHour": 71625,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5d1b33a686f7742523398398",
               "item": "Canister with purified water",
               "count": 1,
-              "unitCost": 51810,
-              "subtotal": 51810,
+              "unitCost": 42900,
+              "subtotal": 42900,
               "method": "Hideout craft: Water Collector Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -1784,81 +1925,70 @@
               "id": "5448fee04bdc2dbc018b4567",
               "item": "Bottle of water (0.6L)",
               "count": 10,
-              "unitPrice": 19900,
-              "gross": 199000,
-              "fee": 24592,
-              "net": 174408,
+              "unitPrice": 20000,
+              "gross": 200000,
+              "fee": 24793,
+              "net": 175207,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 19900,
-              "avg24hPrice": 26401,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 20000,
+              "avg24hPrice": 26620,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         },
         {
-          "craftId": "5ede1e0b7690fa313b632e88",
-          "craft": "Can of beef stew (Small) x1",
-          "stationLevel": 1,
-          "taskUnlock": "596a1e6c86f7741ddc2d3206",
-          "materialCost": 93590,
-          "saleGross": 188888,
-          "fleaFee": 31892,
-          "netRevenue": 156996,
-          "profit": 63406,
-          "durationMinutes": 78.5,
-          "profitPerHour": 48463,
+          "craftId": "5d8a13564ac882218d2085b0",
+          "craft": "Can of condensed milk x3",
+          "stationLevel": 2,
+          "taskUnlock": null,
+          "materialCost": 90999,
+          "saleGross": 216000,
+          "fleaFee": 15156,
+          "netRevenue": 200844,
+          "profit": 109845,
+          "durationMinutes": 81.67,
+          "profitPerHour": 80702,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "57347da92459774491567cf5",
-              "item": "Can of beef stew (Large)",
+              "id": "59e3577886f774176a362503",
+              "item": "Pack of sugar",
               "count": 1,
-              "unitCost": 46500,
-              "subtotal": 46500,
+              "unitCost": 71000,
+              "subtotal": 71000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "57347d8724597744596b4e76",
-              "item": "Can of squash spread",
+              "id": "575146b724597720a27126d5",
+              "item": "Pack of milk",
               "count": 1,
-              "unitCost": 16000,
-              "subtotal": 16000,
+              "unitCost": 19999,
+              "subtotal": 19999,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "57347d3d245977448f7b7f61",
-              "item": "Rye croutons",
-              "count": 1,
-              "unitCost": 31090,
-              "subtotal": 31090,
-              "method": "Trader barter: Therapist LL2",
-              "methodType": "barter",
-              "buyLimit": 3,
               "taskUnlock": null
             }
           ],
           "tools": [],
           "outputs": [
             {
-              "id": "57347d7224597744596b4e72",
-              "item": "Can of beef stew (Small)",
-              "count": 1,
-              "unitPrice": 188888,
-              "gross": 188888,
-              "fee": 31892,
-              "net": 156996,
+              "id": "5734773724597737fd047c14",
+              "item": "Can of condensed milk",
+              "count": 3,
+              "unitPrice": 72000,
+              "gross": 216000,
+              "fee": 15156,
+              "net": 200844,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 188888,
-              "avg24hPrice": 88538,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 72000,
+              "avg24hPrice": 72216,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         }
@@ -1872,25 +2002,80 @@
       "specialRandom": 0,
       "topProfitPerHour": [
         {
+          "craftId": "67f4ec521d41954d4f09a9c8",
+          "craft": "Aquamari water bottle with filter x5",
+          "stationLevel": 2,
+          "taskUnlock": null,
+          "materialCost": 53450,
+          "saleGross": 142095,
+          "fleaFee": 10481,
+          "netRevenue": 131614,
+          "profit": 78164,
+          "durationMinutes": 60,
+          "profitPerHour": 78164,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "5448fee04bdc2dbc018b4567",
+              "item": "Bottle of water (0.6L)",
+              "count": 5,
+              "unitCost": 4290,
+              "subtotal": 21450,
+              "method": "Hideout craft: Nutrition Unit Lv3",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "6389c6c7dbfd5e4b95197e68",
+              "item": "Aquapeps water purification tablets",
+              "count": 1,
+              "unitCost": 32000,
+              "subtotal": 32000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5c0fa877d174af02a012e1cf",
+              "item": "Aquamari water bottle with filter",
+              "count": 5,
+              "unitPrice": 28419,
+              "gross": 142095,
+              "fee": 10481,
+              "net": 131614,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 28419,
+              "avg24hPrice": 28930,
+              "updated": "2026-12-27T01:08:09.000Z"
+            }
+          ]
+        },
+        {
           "craftId": "67f4ec82690e0a541a021d3d",
           "craft": "Emergency Water Ration x2",
           "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 40000,
-          "saleGross": 80000,
-          "fleaFee": 5199,
-          "netRevenue": 74801,
-          "profit": 34801,
+          "materialCost": 50000,
+          "saleGross": 76000,
+          "fleaFee": 4870,
+          "netRevenue": 71130,
+          "profit": 21130,
           "durationMinutes": 30,
-          "profitPerHour": 69602,
+          "profitPerHour": 42260,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "57513f9324597720a7128161",
               "item": "Pack of Grand juice",
               "count": 1,
-              "unitCost": 40000,
-              "subtotal": 40000,
+              "unitCost": 50000,
+              "subtotal": 50000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -1909,70 +2094,15 @@
               "id": "60098b1705871270cd5352a1",
               "item": "Emergency Water Ration",
               "count": 2,
-              "unitPrice": 40000,
-              "gross": 80000,
-              "fee": 5199,
-              "net": 74801,
+              "unitPrice": 38000,
+              "gross": 76000,
+              "fee": 4870,
+              "net": 71130,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 40000,
-              "avg24hPrice": 44727,
-              "updated": "2026-12-26T21:08:11.000Z"
-            }
-          ]
-        },
-        {
-          "craftId": "67f4ec521d41954d4f09a9c8",
-          "craft": "Aquamari water bottle with filter x5",
-          "stationLevel": 2,
-          "taskUnlock": null,
-          "materialCost": 55874,
-          "saleGross": 125000,
-          "fleaFee": 10022,
-          "netRevenue": 114978,
-          "profit": 59104,
-          "durationMinutes": 60,
-          "profitPerHour": 59104,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "5448fee04bdc2dbc018b4567",
-              "item": "Bottle of water (0.6L)",
-              "count": 5,
-              "unitCost": 5181,
-              "subtotal": 25905,
-              "method": "Hideout craft: Nutrition Unit Lv3",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "6389c6c7dbfd5e4b95197e68",
-              "item": "Aquapeps water purification tablets",
-              "count": 1,
-              "unitCost": 29969,
-              "subtotal": 29969,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [],
-          "outputs": [
-            {
-              "id": "5c0fa877d174af02a012e1cf",
-              "item": "Aquamari water bottle with filter",
-              "count": 5,
-              "unitPrice": 25000,
-              "gross": 125000,
-              "fee": 10022,
-              "net": 114978,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 25000,
-              "avg24hPrice": 29932,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 38000,
+              "avg24hPrice": 44444,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         },
@@ -1981,21 +2111,21 @@
           "craft": "Bottle of water (0.6L) x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 5181,
-          "saleGross": 19900,
-          "fleaFee": 2459,
-          "netRevenue": 17441,
-          "profit": 12260,
+          "materialCost": 4290,
+          "saleGross": 20000,
+          "fleaFee": 2479,
+          "netRevenue": 17521,
+          "profit": 13231,
           "durationMinutes": 20,
-          "profitPerHour": 36780,
+          "profitPerHour": 39693,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5448fee04bdc2dbc018b4567",
               "item": "Bottle of water (0.6L)",
               "count": 1,
-              "unitCost": 5181,
-              "subtotal": 5181,
+              "unitCost": 4290,
+              "subtotal": 4290,
               "method": "Hideout craft: Nutrition Unit Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -2008,15 +2138,15 @@
               "id": "5448fee04bdc2dbc018b4567",
               "item": "Bottle of water (0.6L)",
               "count": 1,
-              "unitPrice": 19900,
-              "gross": 19900,
-              "fee": 2459,
-              "net": 17441,
+              "unitPrice": 20000,
+              "gross": 20000,
+              "fee": 2479,
+              "net": 17521,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 19900,
-              "avg24hPrice": 26401,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 20000,
+              "avg24hPrice": 26620,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         }
@@ -2027,21 +2157,21 @@
           "craft": "Aquamari water bottle with filter x5",
           "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 55874,
-          "saleGross": 125000,
-          "fleaFee": 10022,
-          "netRevenue": 114978,
-          "profit": 59104,
+          "materialCost": 53450,
+          "saleGross": 142095,
+          "fleaFee": 10481,
+          "netRevenue": 131614,
+          "profit": 78164,
           "durationMinutes": 60,
-          "profitPerHour": 59104,
+          "profitPerHour": 78164,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5448fee04bdc2dbc018b4567",
               "item": "Bottle of water (0.6L)",
               "count": 5,
-              "unitCost": 5181,
-              "subtotal": 25905,
+              "unitCost": 4290,
+              "subtotal": 21450,
               "method": "Hideout craft: Nutrition Unit Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -2051,8 +2181,8 @@
               "id": "6389c6c7dbfd5e4b95197e68",
               "item": "Aquapeps water purification tablets",
               "count": 1,
-              "unitCost": 29969,
-              "subtotal": 29969,
+              "unitCost": 32000,
+              "subtotal": 32000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -2065,65 +2195,15 @@
               "id": "5c0fa877d174af02a012e1cf",
               "item": "Aquamari water bottle with filter",
               "count": 5,
-              "unitPrice": 25000,
-              "gross": 125000,
-              "fee": 10022,
-              "net": 114978,
+              "unitPrice": 28419,
+              "gross": 142095,
+              "fee": 10481,
+              "net": 131614,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 25000,
-              "avg24hPrice": 29932,
-              "updated": "2026-12-26T21:08:11.000Z"
-            }
-          ]
-        },
-        {
-          "craftId": "67f4ec82690e0a541a021d3d",
-          "craft": "Emergency Water Ration x2",
-          "stationLevel": 2,
-          "taskUnlock": null,
-          "materialCost": 40000,
-          "saleGross": 80000,
-          "fleaFee": 5199,
-          "netRevenue": 74801,
-          "profit": 34801,
-          "durationMinutes": 30,
-          "profitPerHour": 69602,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "57513f9324597720a7128161",
-              "item": "Pack of Grand juice",
-              "count": 1,
-              "unitCost": 40000,
-              "subtotal": 40000,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [
-            {
-              "id": "5d1b39a386f774252339976f",
-              "item": "Silicone tube",
-              "count": 1
-            }
-          ],
-          "outputs": [
-            {
-              "id": "60098b1705871270cd5352a1",
-              "item": "Emergency Water Ration",
-              "count": 2,
-              "unitPrice": 40000,
-              "gross": 80000,
-              "fee": 5199,
-              "net": 74801,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 40000,
-              "avg24hPrice": 44727,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 28419,
+              "avg24hPrice": 28930,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         },
@@ -2132,21 +2212,21 @@
           "craft": "Canister with purified water x1",
           "stationLevel": 3,
           "taskUnlock": null,
-          "materialCost": 51810,
-          "saleGross": 87777,
-          "fleaFee": 5405,
-          "netRevenue": 82372,
-          "profit": 30562,
+          "materialCost": 42900,
+          "saleGross": 90000,
+          "fleaFee": 5555,
+          "netRevenue": 84445,
+          "profit": 41545,
           "durationMinutes": 325,
-          "profitPerHour": 5642,
+          "profitPerHour": 7670,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "5d1b385e86f774252167b98a",
               "item": "Water filter",
               "count": 0.66,
-              "unitCost": 78500,
-              "subtotal": 51810,
+              "unitCost": 65000,
+              "subtotal": 42900,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -2159,15 +2239,65 @@
               "id": "5d1b33a686f7742523398398",
               "item": "Canister with purified water",
               "count": 1,
-              "unitPrice": 87777,
-              "gross": 87777,
-              "fee": 5405,
-              "net": 82372,
+              "unitPrice": 90000,
+              "gross": 90000,
+              "fee": 5555,
+              "net": 84445,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 87777,
-              "avg24hPrice": 137783,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 90000,
+              "avg24hPrice": 120619,
+              "updated": "2026-12-27T01:08:09.000Z"
+            }
+          ]
+        },
+        {
+          "craftId": "67f4ec82690e0a541a021d3d",
+          "craft": "Emergency Water Ration x2",
+          "stationLevel": 2,
+          "taskUnlock": null,
+          "materialCost": 50000,
+          "saleGross": 76000,
+          "fleaFee": 4870,
+          "netRevenue": 71130,
+          "profit": 21130,
+          "durationMinutes": 30,
+          "profitPerHour": 42260,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "57513f9324597720a7128161",
+              "item": "Pack of Grand juice",
+              "count": 1,
+              "unitCost": 50000,
+              "subtotal": 50000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [
+            {
+              "id": "5d1b39a386f774252339976f",
+              "item": "Silicone tube",
+              "count": 1
+            }
+          ],
+          "outputs": [
+            {
+              "id": "60098b1705871270cd5352a1",
+              "item": "Emergency Water Ration",
+              "count": 2,
+              "unitPrice": 38000,
+              "gross": 76000,
+              "fee": 4870,
+              "net": 71130,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 38000,
+              "avg24hPrice": 44444,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ]
         }
@@ -2181,103 +2311,81 @@
       "specialRandom": 0,
       "topProfitPerHour": [
         {
-          "craftId": "68f0e32460d1d6ebba02de4a",
-          "craft": "Light bulb x4",
+          "craftId": "677d4db74ac9193862043ee9",
+          "craft": "Toolset x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 76887,
-          "saleGross": 296000,
-          "fleaFee": 35639,
-          "netRevenue": 260361,
-          "profit": 183474,
-          "durationMinutes": 60,
-          "profitPerHour": 183474,
+          "materialCost": 240552,
+          "saleGross": 333333,
+          "fleaFee": 49184,
+          "netRevenue": 284149,
+          "profit": 43597,
+          "durationMinutes": 7.7,
+          "profitPerHour": 339717,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "5c06779c86f77426e00dd782",
-              "item": "Bundle of wires",
-              "count": 2,
-              "unitCost": 9500,
-              "subtotal": 19000,
-              "method": "Hideout craft: Workbench Lv1",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "590c31c586f774245e3141b2",
-              "item": "Pack of nails",
+              "id": "590c2b4386f77425357b6123",
+              "item": "Pliers",
               "count": 1,
-              "unitCost": 9000,
-              "subtotal": 9000,
+              "unitCost": 19777,
+              "subtotal": 19777,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "61bf7b6302b3924be92fa8c3",
-              "item": "Metal spare parts",
+              "id": "590c2d8786f774245b1f03f3",
+              "item": "Screwdriver",
               "count": 1,
-              "unitCost": 48887,
-              "subtotal": 48887,
-              "method": "Flea Market",
-              "methodType": "flea",
-              "buyLimit": null,
-              "taskUnlock": null
-            }
-          ],
-          "tools": [],
-          "outputs": [
-            {
-              "id": "5d1b392c86f77425243e98fe",
-              "item": "Light bulb",
-              "count": 4,
-              "unitPrice": 74000,
-              "gross": 296000,
-              "fee": 35639,
-              "net": 260361,
-              "sellTo": "Flea Market",
-              "methodType": "flea",
-              "lastLowPrice": 74000,
-              "avg24hPrice": 59312,
-              "updated": "2026-12-26T21:58:28.000Z"
-            }
-          ]
-        },
-        {
-          "craftId": "5dd3c9c8449c0c31795b0f0b",
-          "craft": "Gunpowder \"Hawk\" x3",
-          "stationLevel": 1,
-          "taskUnlock": null,
-          "materialCost": 50413,
-          "saleGross": 147000,
-          "fleaFee": 9122,
-          "netRevenue": 137878,
-          "profit": 87466,
-          "durationMinutes": 35.83,
-          "profitPerHour": 146454,
-          "sellTo": "Flea Market",
-          "materials": [
-            {
-              "id": "57347b8b24597737dd42e192",
-              "item": "Classic matches",
-              "count": 1,
-              "unitCost": 31111,
-              "subtotal": 31111,
+              "unitCost": 23000,
+              "subtotal": 23000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "5d6fc78386f77449d825f9dc",
-              "item": "Gunpowder \"Eagle\"",
+              "id": "590c311186f77424d1667482",
+              "item": "Wrench",
               "count": 1,
-              "unitCost": 19302,
-              "subtotal": 19302,
-              "method": "Hideout craft: Workbench Lv2",
+              "unitCost": 56665,
+              "subtotal": 56665,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5734795124597738002c6176",
+              "item": "Insulating tape",
+              "count": 1,
+              "unitCost": 9999,
+              "subtotal": 9999,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "590c2c9c86f774245b1f03f2",
+              "item": "Construction measuring tape",
+              "count": 1,
+              "unitCost": 111111,
+              "subtotal": 111111,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5e2af4a786f7746d3f3c3400",
+              "item": "Ripstop fabric",
+              "count": 1,
+              "unitCost": 20000,
+              "subtotal": 20000,
+              "method": "Hideout craft: Lavatory Lv1",
               "methodType": "craft",
               "buyLimit": null,
               "taskUnlock": null
@@ -2286,18 +2394,18 @@
           "tools": [],
           "outputs": [
             {
-              "id": "5d6fc87386f77449db3db94e",
-              "item": "Gunpowder \"Hawk\"",
-              "count": 3,
-              "unitPrice": 49000,
-              "gross": 147000,
-              "fee": 9122,
-              "net": 137878,
+              "id": "590c2e1186f77425357b6124",
+              "item": "Toolset",
+              "count": 1,
+              "unitPrice": 333333,
+              "gross": 333333,
+              "fee": 49184,
+              "net": 284149,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 49000,
-              "avg24hPrice": 56808,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 333333,
+              "avg24hPrice": 206573,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -2307,12 +2415,12 @@
           "stationLevel": 1,
           "taskUnlock": null,
           "materialCost": 7920,
-          "saleGross": 46800,
-          "fleaFee": 2874,
-          "netRevenue": 43926,
-          "profit": 36006,
+          "saleGross": 49554,
+          "fleaFee": 3054,
+          "netRevenue": 46500,
+          "profit": 38580,
           "durationMinutes": 15,
-          "profitPerHour": 144024,
+          "profitPerHour": 154320,
           "sellTo": "Flea Market",
           "materials": [
             {
@@ -2339,15 +2447,70 @@
               "id": "590c5a7286f7747884343aea",
               "item": "Gunpowder \"Kite\"",
               "count": 2,
-              "unitPrice": 23400,
-              "gross": 46800,
-              "fee": 2874,
-              "net": 43926,
+              "unitPrice": 24777,
+              "gross": 49554,
+              "fee": 3054,
+              "net": 46500,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 23400,
-              "avg24hPrice": 30275,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 24777,
+              "avg24hPrice": 30567,
+              "updated": "2026-12-27T01:38:10.000Z"
+            }
+          ]
+        },
+        {
+          "craftId": "5dd3c9c8449c0c31795b0f0b",
+          "craft": "Gunpowder \"Hawk\" x3",
+          "stationLevel": 1,
+          "taskUnlock": null,
+          "materialCost": 63458,
+          "saleGross": 144000,
+          "fleaFee": 8966,
+          "netRevenue": 135034,
+          "profit": 71577,
+          "durationMinutes": 35.83,
+          "profitPerHour": 119849,
+          "sellTo": "Flea Market",
+          "materials": [
+            {
+              "id": "57347b8b24597737dd42e192",
+              "item": "Classic matches",
+              "count": 1,
+              "unitCost": 45000,
+              "subtotal": 45000,
+              "method": "Flea Market",
+              "methodType": "flea",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "5d6fc78386f77449d825f9dc",
+              "item": "Gunpowder \"Eagle\"",
+              "count": 1,
+              "unitCost": 18458,
+              "subtotal": 18458,
+              "method": "Hideout craft: Workbench Lv2",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            }
+          ],
+          "tools": [],
+          "outputs": [
+            {
+              "id": "5d6fc87386f77449db3db94e",
+              "item": "Gunpowder \"Hawk\"",
+              "count": 3,
+              "unitPrice": 48000,
+              "gross": 144000,
+              "fee": 8966,
+              "net": 135034,
+              "sellTo": "Flea Market",
+              "methodType": "flea",
+              "lastLowPrice": 48000,
+              "avg24hPrice": 57122,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         }
@@ -2358,21 +2521,21 @@
           "craft": "Hand drill x1",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 163773,
-          "saleGross": 490000,
-          "fleaFee": 60758,
-          "netRevenue": 429242,
-          "profit": 265469,
+          "materialCost": 132776,
+          "saleGross": 469999,
+          "fleaFee": 56786,
+          "netRevenue": 413213,
+          "profit": 280437,
           "durationMinutes": 150,
-          "profitPerHour": 106188,
+          "profitPerHour": 112175,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "57347c77245977448d35f6e2",
               "item": "Screw nuts",
               "count": 1,
-              "unitCost": 25999,
-              "subtotal": 25999,
+              "unitCost": 15000,
+              "subtotal": 15000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -2393,8 +2556,8 @@
               "id": "61bf7b6302b3924be92fa8c3",
               "item": "Metal spare parts",
               "count": 2,
-              "unitCost": 48887,
-              "subtotal": 97774,
+              "unitCost": 38888,
+              "subtotal": 77776,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -2407,81 +2570,81 @@
               "id": "5d1b317c86f7742523398392",
               "item": "Hand drill",
               "count": 1,
-              "unitPrice": 490000,
-              "gross": 490000,
-              "fee": 60758,
-              "net": 429242,
+              "unitPrice": 469999,
+              "gross": 469999,
+              "fee": 56786,
+              "net": 413213,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 490000,
-              "avg24hPrice": 162186,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 469999,
+              "avg24hPrice": 393357,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
         {
-          "craftId": "68f0e32460d1d6ebba02de4a",
-          "craft": "Light bulb x4",
-          "stationLevel": 1,
+          "craftId": "600a9a34189b226f40059743",
+          "craft": "NIXXOR lens x2",
+          "stationLevel": 2,
           "taskUnlock": null,
-          "materialCost": 76887,
-          "saleGross": 296000,
-          "fleaFee": 35639,
-          "netRevenue": 260361,
-          "profit": 183474,
-          "durationMinutes": 60,
-          "profitPerHour": 183474,
+          "materialCost": 29666,
+          "saleGross": 333000,
+          "fleaFee": 36160,
+          "netRevenue": 296840,
+          "profit": 267174,
+          "durationMinutes": 151.67,
+          "profitPerHour": 105695,
           "sellTo": "Flea Market",
           "materials": [
             {
-              "id": "5c06779c86f77426e00dd782",
-              "item": "Bundle of wires",
-              "count": 2,
-              "unitCost": 9500,
-              "subtotal": 19000,
-              "method": "Hideout craft: Workbench Lv1",
-              "methodType": "craft",
-              "buyLimit": null,
-              "taskUnlock": null
-            },
-            {
-              "id": "590c31c586f774245e3141b2",
-              "item": "Pack of nails",
+              "id": "5b4391a586f7745321235ab2",
+              "item": "WI-FI Camera",
               "count": 1,
-              "unitCost": 9000,
-              "subtotal": 9000,
+              "unitCost": 24666,
+              "subtotal": 24666,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
             {
-              "id": "61bf7b6302b3924be92fa8c3",
-              "item": "Metal spare parts",
+              "id": "59e366c186f7741778269d85",
+              "item": "Piece of plexiglass",
               "count": 1,
-              "unitCost": 48887,
-              "subtotal": 48887,
+              "unitCost": 5000,
+              "subtotal": 5000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             }
           ],
-          "tools": [],
+          "tools": [
+            {
+              "id": "590c2e1186f77425357b6124",
+              "item": "Toolset",
+              "count": 1
+            },
+            {
+              "id": "590c639286f774151567fa95",
+              "item": "Tech manual",
+              "count": 1
+            }
+          ],
           "outputs": [
             {
-              "id": "5d1b392c86f77425243e98fe",
-              "item": "Light bulb",
-              "count": 4,
-              "unitPrice": 74000,
-              "gross": 296000,
-              "fee": 35639,
-              "net": 260361,
+              "id": "5d1b2ffd86f77425243e8d17",
+              "item": "NIXXOR lens",
+              "count": 2,
+              "unitPrice": 166500,
+              "gross": 333000,
+              "fee": 36160,
+              "net": 296840,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 74000,
-              "avg24hPrice": 59312,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 166500,
+              "avg24hPrice": 113412,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         },
@@ -2490,21 +2653,21 @@
           "craft": "Capacitors x6",
           "stationLevel": 1,
           "taskUnlock": null,
-          "materialCost": 39750,
-          "saleGross": 239994,
-          "fleaFee": 45815,
-          "netRevenue": 194179,
-          "profit": 154429,
+          "materialCost": 33333,
+          "saleGross": 240000,
+          "fleaFee": 45817,
+          "netRevenue": 194183,
+          "profit": 160850,
           "durationMinutes": 124.17,
-          "profitPerHour": 74623,
+          "profitPerHour": 77726,
           "sellTo": "Flea Market",
           "materials": [
             {
               "id": "57347c2e24597744902c94a1",
               "item": "Power supply unit",
               "count": 1,
-              "unitCost": 39750,
-              "subtotal": 39750,
+              "unitCost": 33333,
+              "subtotal": 33333,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -2523,15 +2686,15 @@
               "id": "5c06782b86f77426df5407d2",
               "item": "Capacitors",
               "count": 6,
-              "unitPrice": 39999,
-              "gross": 239994,
-              "fee": 45815,
-              "net": 194179,
+              "unitPrice": 40000,
+              "gross": 240000,
+              "fee": 45817,
+              "net": 194183,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 39999,
-              "avg24hPrice": 32819,
-              "updated": "2026-12-26T21:58:28.000Z"
+              "lastLowPrice": 40000,
+              "avg24hPrice": 37005,
+              "updated": "2026-12-27T01:38:10.000Z"
             }
           ]
         }
@@ -2539,6 +2702,18 @@
     }
   ],
   "incomplete": [
+    {
+      "craftId": "5e0756095a20a05b76027357",
+      "station": "Christmas Tree",
+      "craft": "Mystery Ranch Terraframe backpack (Olive Drab) x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6589756f5c4f0642a502d54d",
+      "station": "Christmas Tree",
+      "craft": "Custom Guns NL545 (GP) 5.45x39 assault rifle Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
     {
       "craftId": "68fe55248312b42f5f02129a",
       "station": "Intelligence Center",
@@ -2550,6 +2725,36 @@
       "station": "Intelligence Center",
       "craft": "Reprogrammed RFID keycard with Mr. Kerman's hash codes x1",
       "reason": "No sale price for Reprogrammed RFID keycard with Mr. Kerman's hash codes"
+    },
+    {
+      "craftId": "6b2cf7fcc1c957ea840a1c79",
+      "station": "Christmas Tree",
+      "craft": "HK G3 SEF 7.62x51 battle rifle Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2d199101edf0d9aa0779df",
+      "station": "Christmas Tree",
+      "craft": "SPRTN Elaphros ballistic plate x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2cf73db00eb296170c2e87",
+      "station": "Christmas Tree",
+      "craft": "GIAT FAMAS G2 5.56x45 assault rifle Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2d1939b00eb296170c2fa3",
+      "station": "Christmas Tree",
+      "craft": "SJ12 TGLabs combat stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2cfc61c1c957ea840a1c8c",
+      "station": "Christmas Tree",
+      "craft": "Avon M53A1 gas mask x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
     },
     {
       "craftId": "6a50095e2a763b0f4c034024",
@@ -2564,6 +2769,12 @@
       "reason": "No acquisition price for Secure container Gamma"
     },
     {
+      "craftId": "6b2d237e72ddc62f48096743",
+      "station": "Christmas Tree",
+      "craft": "Mystery Ranch Terraframe backpack (Olive Drab) x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
       "craftId": "6399c421d65735732c6ba765",
       "station": "Intelligence Center",
       "craft": "Digital secure DSP radio transmitter x1",
@@ -2576,6 +2787,18 @@
       "reason": "No acquisition price for Secure container Gamma"
     },
     {
+      "craftId": "5e0755b97f8ea74cc332bf78",
+      "station": "Christmas Tree",
+      "craft": "Kalashnikov AK-308 7.62x51 assault rifle Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "5fe338e364adb27bb90594be",
+      "station": "Christmas Tree",
+      "craft": "M.U.L.E. stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
       "craftId": "6666d829a8298779fc40e537",
       "station": "Workbench",
       "craft": "Unlocked supply crate (Rare) x1",
@@ -2586,6 +2809,24 @@
       "station": "Intelligence Center",
       "craft": "Hard drive printout x1",
       "reason": "No sale price for Hard drive printout"
+    },
+    {
+      "craftId": "6b2d1abdcd4b3968c0099e0f",
+      "station": "Christmas Tree",
+      "craft": "SV-98 7.62x54R bolt-action sniper rifle Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "6b2d1b40df5b23e4a20cf69c",
+      "station": "Christmas Tree",
+      "craft": "SR-2M Veresk 9x21 submachine gun Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "6b2cfd0732de1c30c00678ee",
+      "station": "Christmas Tree",
+      "craft": "Olivier salad box x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
     },
     {
       "craftId": "67c9d447b53b0fcf1d0bb0ab",
@@ -2612,6 +2853,24 @@
       "reason": "No sale price for Reprogrammed RFID keycard with Prapor's hash codes"
     },
     {
+      "craftId": "5e0758f99694354c4d2bfd47",
+      "station": "Christmas Tree",
+      "craft": "AS VAL MOD.4 9x39 special assault rifle Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Violet)"
+    },
+    {
+      "craftId": "61b9da93e7304721fe66ab53",
+      "station": "Christmas Tree",
+      "craft": "SJ6 TGLabs combat stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2cfc991946f800cc061c16",
+      "station": "Christmas Tree",
+      "craft": "RSP-30 reactive signal cartridge (Firework) x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
       "craftId": "67caf5c5bfe0242ab1032966",
       "station": "Workbench",
       "craft": "Unlocked equipment crate (BattlePass 0) x1",
@@ -2622,6 +2881,18 @@
       "station": "Workbench",
       "craft": "Unlocked valuables crate (Rare) x1",
       "reason": "No acquisition price for Locked valuables crate (Rare)"
+    },
+    {
+      "craftId": "6b2cfe65d427f6d4fa063769",
+      "station": "Christmas Tree",
+      "craft": "Mr. Holodilnick thermal bag x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "693addffbf53dfaae20dfde9",
+      "station": "Christmas Tree",
+      "craft": "Tangerine x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
     },
     {
       "craftId": "67c9d4b251ce173bff01eec7",
@@ -2636,16 +2907,76 @@
       "reason": "No acquisition price for Kruglov's RFID keycard"
     },
     {
+      "craftId": "6b2d187791c6f6717d0a676d",
+      "station": "Christmas Tree",
+      "craft": "AHF1-M stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "61b9da10695bdc188002db3a",
+      "station": "Christmas Tree",
+      "craft": "Trimadol stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "5fe3394e8a67d12f5f24c8e0",
+      "station": "Christmas Tree",
+      "craft": "Grizzly medical kit x2",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
       "craftId": "67bc88ec4e7dbc3aa2024321",
       "station": "Workbench",
       "craft": "Armored case x1",
       "reason": "No acquisition price for Armored case"
     },
     {
+      "craftId": "6b2d183b13b327204e0b0e4e",
+      "station": "Christmas Tree",
+      "craft": "2A2-(b-TG) stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2d18e0b00eb296170c2fa1",
+      "station": "Christmas Tree",
+      "craft": "Adrenaline injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "61b9da6a66f37641c8240014",
+      "station": "Christmas Tree",
+      "craft": "eTG-change regenerative stimulant injector x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
       "craftId": "66575197464c4b4ba4671004",
       "station": "Workbench",
       "craft": "Unlocked weapon crate (Rare) x1",
       "reason": "No acquisition price for Locked weapon crate (Rare)"
+    },
+    {
+      "craftId": "6b2cfdfab00eb296170c2eba",
+      "station": "Christmas Tree",
+      "craft": "Ded Moroz figurine x1",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "6b2d178591c6f6717d0a676c",
+      "station": "Christmas Tree",
+      "craft": "Sudak-Tudak marine repair kit x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
+    },
+    {
+      "craftId": "6b2d17f932de1c30c00679cf",
+      "station": "Christmas Tree",
+      "craft": "Salewa first aid kit x2",
+      "reason": "No acquisition price for Christmas tree ornament (Red)"
+    },
+    {
+      "craftId": "658976555aa97f488d096ca7",
+      "station": "Christmas Tree",
+      "craft": "Stich Profi Stich Defense mod.2 plate carrier (MultiCam) x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
     },
     {
       "craftId": "6666d899eb78191c502350b2",
@@ -2658,6 +2989,12 @@
       "station": "Intelligence Center",
       "craft": "Decrypted intelligence folder x1",
       "reason": "No acquisition price for Military thumb drive"
+    },
+    {
+      "craftId": "5e0759e73c392e0367260488",
+      "station": "Christmas Tree",
+      "craft": "TKPD 9.3x64 carbine Default x1",
+      "reason": "No acquisition price for Christmas tree ornament (Silver)"
     },
     {
       "craftId": "655b65fc1273611d2462ab77",
@@ -2680,11 +3017,11 @@
           "item": "5d1b371186f774253763a656 Name",
           "normalizedName": "expeditionary-fuel-tank",
           "capacity": 60,
-          "acquisitionCost": 100000,
+          "acquisitionCost": 125000,
           "acquisitionMethod": "Trader barter: Therapist LL2",
           "runtimeHours": 25.26,
-          "costPerHour": 3958.33,
-          "costPerDay": 95000,
+          "costPerHour": 4947.92,
+          "costPerDay": 118750,
           "status": "complete"
         },
         {
@@ -2692,11 +3029,11 @@
           "item": "5d1b36a186f7742523398433 Name",
           "normalizedName": "metal-fuel-tank",
           "capacity": 100,
-          "acquisitionCost": 118629,
+          "acquisitionCost": 123810,
           "acquisitionMethod": "Trader barter: Prapor LL2",
           "runtimeHours": 42.11,
-          "costPerHour": 2817.44,
-          "costPerDay": 67619,
+          "costPerHour": 2940.49,
+          "costPerDay": 70572,
           "status": "complete"
         }
       ],
@@ -2705,14 +3042,14 @@
         "item": "5d1b36a186f7742523398433 Name",
         "normalizedName": "metal-fuel-tank",
         "capacity": 100,
-        "acquisitionCost": 118629,
+        "acquisitionCost": 123810,
         "acquisitionMethod": "Trader barter: Prapor LL2",
         "runtimeHours": 42.11,
-        "costPerHour": 2817.44,
-        "costPerDay": 67619,
+        "costPerHour": 2940.49,
+        "costPerDay": 70572,
         "status": "complete"
       },
-      "dailyFuelCost": 67619
+      "dailyFuelCost": 70572
     },
     "bitcoinFarm": {
       "status": "complete",
@@ -2721,7 +3058,7 @@
       "formulaVerifiedAt": "2026-09-03",
       "graphicsCard": {
         "itemId": "57347ca924597744596b4e71",
-        "acquisitionCost": 378039,
+        "acquisitionCost": 365324,
         "acquisitionMethod": "Hideout craft: Intelligence Center Lv3"
       },
       "variants": [
@@ -2733,12 +3070,12 @@
           "bitcoinNetSaleEach": 289506,
           "saleDestination": "Skier",
           "revenuePerDay": 83378,
-          "fuelCostPerDay": 67619,
-          "netProfitPerDay": 15759,
-          "gpuUnitAcquisitionCost": 378039,
+          "fuelCostPerDay": 70572,
+          "netProfitPerDay": 12806,
+          "gpuUnitAcquisitionCost": 365324,
           "gpuAcquisitionMethod": "Hideout craft: Intelligence Center Lv3",
-          "installedGpuCapital": 378039,
-          "simpleCapitalPaybackDays": 23.99
+          "installedGpuCapital": 365324,
+          "simpleCapitalPaybackDays": 28.53
         },
         {
           "gpuCount": 10,
@@ -2748,12 +3085,12 @@
           "bitcoinNetSaleEach": 289506,
           "saleDestination": "Skier",
           "revenuePerDay": 114313,
-          "fuelCostPerDay": 67619,
-          "netProfitPerDay": 46694,
-          "gpuUnitAcquisitionCost": 378039,
+          "fuelCostPerDay": 70572,
+          "netProfitPerDay": 43741,
+          "gpuUnitAcquisitionCost": 365324,
           "gpuAcquisitionMethod": "Hideout craft: Intelligence Center Lv3",
-          "installedGpuCapital": 3780390,
-          "simpleCapitalPaybackDays": 80.96
+          "installedGpuCapital": 3653240,
+          "simpleCapitalPaybackDays": 83.52
         },
         {
           "gpuCount": 25,
@@ -2763,12 +3100,12 @@
           "bitcoinNetSaleEach": 289506,
           "saleDestination": "Skier",
           "revenuePerDay": 165872,
-          "fuelCostPerDay": 67619,
-          "netProfitPerDay": 98253,
-          "gpuUnitAcquisitionCost": 378039,
+          "fuelCostPerDay": 70572,
+          "netProfitPerDay": 95300,
+          "gpuUnitAcquisitionCost": 365324,
           "gpuAcquisitionMethod": "Hideout craft: Intelligence Center Lv3",
-          "installedGpuCapital": 9450975,
-          "simpleCapitalPaybackDays": 96.19
+          "installedGpuCapital": 9133100,
+          "simpleCapitalPaybackDays": 95.84
         },
         {
           "gpuCount": 50,
@@ -2778,12 +3115,12 @@
           "bitcoinNetSaleEach": 289506,
           "saleDestination": "Skier",
           "revenuePerDay": 251803,
-          "fuelCostPerDay": 67619,
-          "netProfitPerDay": 184184,
-          "gpuUnitAcquisitionCost": 378039,
+          "fuelCostPerDay": 70572,
+          "netProfitPerDay": 181231,
+          "gpuUnitAcquisitionCost": 365324,
           "gpuAcquisitionMethod": "Hideout craft: Intelligence Center Lv3",
-          "installedGpuCapital": 18901950,
-          "simpleCapitalPaybackDays": 102.63
+          "installedGpuCapital": 18266200,
+          "simpleCapitalPaybackDays": 100.79
         }
       ]
     },
@@ -2803,20 +3140,20 @@
             "durationSeconds": 19500,
             "durationHours": 5.42,
             "cyclesPerDay": 4.43,
-            "materialCostPerCycle": 51810,
-            "netRevenuePerCycle": 82372,
-            "profitPerCycleBeforeFuel": 30562,
-            "profitPerDayBeforeFuel": 135413,
-            "standaloneFuelCostPerDay": 67619,
-            "profitPerDayStandalone": 67794,
-            "profitPerDayMarginalIfGeneratorAlreadyRunning": 135413,
+            "materialCostPerCycle": 42900,
+            "netRevenuePerCycle": 84445,
+            "profitPerCycleBeforeFuel": 41545,
+            "profitPerDayBeforeFuel": 184076,
+            "standaloneFuelCostPerDay": 70572,
+            "profitPerDayStandalone": 113504,
+            "profitPerDayMarginalIfGeneratorAlreadyRunning": 184076,
             "materials": [
               {
                 "id": "5d1b385e86f774252167b98a",
                 "item": "Water filter",
                 "count": 0.66,
-                "unitCost": 78500,
-                "subtotal": 51810,
+                "unitCost": 65000,
+                "subtotal": 42900,
                 "method": "Flea Market",
                 "methodType": "flea",
                 "buyLimit": null,
@@ -2828,15 +3165,15 @@
                 "id": "5d1b33a686f7742523398398",
                 "item": "Canister with purified water",
                 "count": 1,
-                "unitPrice": 87777,
-                "gross": 87777,
-                "fee": 5405,
-                "net": 82372,
+                "unitPrice": 90000,
+                "gross": 90000,
+                "fee": 5555,
+                "net": 84445,
                 "sellTo": "Flea Market",
                 "methodType": "flea",
-                "lastLowPrice": 87777,
-                "avg24hPrice": 137783,
-                "updated": "2026-12-26T21:08:11.000Z"
+                "lastLowPrice": 90000,
+                "avg24hPrice": 120619,
+                "updated": "2026-12-27T01:08:09.000Z"
               }
             ],
             "sellTo": "Flea Market"
@@ -2848,20 +3185,20 @@
             "durationSeconds": 3600,
             "durationHours": 1,
             "cyclesPerDay": 24,
-            "materialCostPerCycle": 55874,
-            "netRevenuePerCycle": 114978,
-            "profitPerCycleBeforeFuel": 59104,
-            "profitPerDayBeforeFuel": 1418496,
-            "standaloneFuelCostPerDay": 67619,
-            "profitPerDayStandalone": 1350877,
-            "profitPerDayMarginalIfGeneratorAlreadyRunning": 1418496,
+            "materialCostPerCycle": 53450,
+            "netRevenuePerCycle": 131614,
+            "profitPerCycleBeforeFuel": 78164,
+            "profitPerDayBeforeFuel": 1875936,
+            "standaloneFuelCostPerDay": 70572,
+            "profitPerDayStandalone": 1805364,
+            "profitPerDayMarginalIfGeneratorAlreadyRunning": 1875936,
             "materials": [
               {
                 "id": "5448fee04bdc2dbc018b4567",
                 "item": "Bottle of water (0.6L)",
                 "count": 5,
-                "unitCost": 5181,
-                "subtotal": 25905,
+                "unitCost": 4290,
+                "subtotal": 21450,
                 "method": "Hideout craft: Nutrition Unit Lv3",
                 "methodType": "craft",
                 "buyLimit": null,
@@ -2871,8 +3208,8 @@
                 "id": "6389c6c7dbfd5e4b95197e68",
                 "item": "Aquapeps water purification tablets",
                 "count": 1,
-                "unitCost": 29969,
-                "subtotal": 29969,
+                "unitCost": 32000,
+                "subtotal": 32000,
                 "method": "Flea Market",
                 "methodType": "flea",
                 "buyLimit": null,
@@ -2884,15 +3221,15 @@
                 "id": "5c0fa877d174af02a012e1cf",
                 "item": "Aquamari water bottle with filter",
                 "count": 5,
-                "unitPrice": 25000,
-                "gross": 125000,
-                "fee": 10022,
-                "net": 114978,
+                "unitPrice": 28419,
+                "gross": 142095,
+                "fee": 10481,
+                "net": 131614,
                 "sellTo": "Flea Market",
                 "methodType": "flea",
-                "lastLowPrice": 25000,
-                "avg24hPrice": 29932,
-                "updated": "2026-12-26T21:08:11.000Z"
+                "lastLowPrice": 28419,
+                "avg24hPrice": 28930,
+                "updated": "2026-12-27T01:08:09.000Z"
               }
             ],
             "sellTo": "Flea Market"
@@ -2904,20 +3241,20 @@
             "durationSeconds": 1200,
             "durationHours": 0.33,
             "cyclesPerDay": 72,
-            "materialCostPerCycle": 5181,
-            "netRevenuePerCycle": 17441,
-            "profitPerCycleBeforeFuel": 12260,
-            "profitPerDayBeforeFuel": 882720,
-            "standaloneFuelCostPerDay": 67619,
-            "profitPerDayStandalone": 815101,
-            "profitPerDayMarginalIfGeneratorAlreadyRunning": 882720,
+            "materialCostPerCycle": 4290,
+            "netRevenuePerCycle": 17521,
+            "profitPerCycleBeforeFuel": 13231,
+            "profitPerDayBeforeFuel": 952632,
+            "standaloneFuelCostPerDay": 70572,
+            "profitPerDayStandalone": 882060,
+            "profitPerDayMarginalIfGeneratorAlreadyRunning": 952632,
             "materials": [
               {
                 "id": "5448fee04bdc2dbc018b4567",
                 "item": "Bottle of water (0.6L)",
                 "count": 1,
-                "unitCost": 5181,
-                "subtotal": 5181,
+                "unitCost": 4290,
+                "subtotal": 4290,
                 "method": "Hideout craft: Nutrition Unit Lv3",
                 "methodType": "craft",
                 "buyLimit": null,
@@ -2929,15 +3266,15 @@
                 "id": "5448fee04bdc2dbc018b4567",
                 "item": "Bottle of water (0.6L)",
                 "count": 1,
-                "unitPrice": 19900,
-                "gross": 19900,
-                "fee": 2459,
-                "net": 17441,
+                "unitPrice": 20000,
+                "gross": 20000,
+                "fee": 2479,
+                "net": 17521,
                 "sellTo": "Flea Market",
                 "methodType": "flea",
-                "lastLowPrice": 19900,
-                "avg24hPrice": 26401,
-                "updated": "2026-12-26T21:08:11.000Z"
+                "lastLowPrice": 20000,
+                "avg24hPrice": 26620,
+                "updated": "2026-12-27T01:08:09.000Z"
               }
             ],
             "sellTo": "Flea Market"
@@ -2949,20 +3286,20 @@
             "durationSeconds": 1800,
             "durationHours": 0.5,
             "cyclesPerDay": 48,
-            "materialCostPerCycle": 40000,
-            "netRevenuePerCycle": 74801,
-            "profitPerCycleBeforeFuel": 34801,
-            "profitPerDayBeforeFuel": 1670448,
-            "standaloneFuelCostPerDay": 67619,
-            "profitPerDayStandalone": 1602829,
-            "profitPerDayMarginalIfGeneratorAlreadyRunning": 1670448,
+            "materialCostPerCycle": 50000,
+            "netRevenuePerCycle": 71130,
+            "profitPerCycleBeforeFuel": 21130,
+            "profitPerDayBeforeFuel": 1014240,
+            "standaloneFuelCostPerDay": 70572,
+            "profitPerDayStandalone": 943668,
+            "profitPerDayMarginalIfGeneratorAlreadyRunning": 1014240,
             "materials": [
               {
                 "id": "57513f9324597720a7128161",
                 "item": "Pack of Grand juice",
                 "count": 1,
-                "unitCost": 40000,
-                "subtotal": 40000,
+                "unitCost": 50000,
+                "subtotal": 50000,
                 "method": "Flea Market",
                 "methodType": "flea",
                 "buyLimit": null,
@@ -2974,41 +3311,52 @@
                 "id": "60098b1705871270cd5352a1",
                 "item": "Emergency Water Ration",
                 "count": 2,
-                "unitPrice": 40000,
-                "gross": 80000,
-                "fee": 5199,
-                "net": 74801,
+                "unitPrice": 38000,
+                "gross": 76000,
+                "fee": 4870,
+                "net": 71130,
                 "sellTo": "Flea Market",
                 "methodType": "flea",
-                "lastLowPrice": 40000,
-                "avg24hPrice": 44727,
-                "updated": "2026-12-26T21:08:11.000Z"
+                "lastLowPrice": 38000,
+                "avg24hPrice": 44444,
+                "updated": "2026-12-27T01:08:09.000Z"
               }
             ],
             "sellTo": "Flea Market"
           }
         ],
         "recommendedByDailyProfitBeforeFuel": {
-          "craftId": "67f4ec82690e0a541a021d3d",
+          "craftId": "67f4ec521d41954d4f09a9c8",
           "station": "Water Collector",
-          "craft": "Emergency Water Ration x2",
-          "durationSeconds": 1800,
-          "durationHours": 0.5,
-          "cyclesPerDay": 48,
-          "materialCostPerCycle": 40000,
-          "netRevenuePerCycle": 74801,
-          "profitPerCycleBeforeFuel": 34801,
-          "profitPerDayBeforeFuel": 1670448,
-          "standaloneFuelCostPerDay": 67619,
-          "profitPerDayStandalone": 1602829,
-          "profitPerDayMarginalIfGeneratorAlreadyRunning": 1670448,
+          "craft": "Aquamari water bottle with filter x5",
+          "durationSeconds": 3600,
+          "durationHours": 1,
+          "cyclesPerDay": 24,
+          "materialCostPerCycle": 53450,
+          "netRevenuePerCycle": 131614,
+          "profitPerCycleBeforeFuel": 78164,
+          "profitPerDayBeforeFuel": 1875936,
+          "standaloneFuelCostPerDay": 70572,
+          "profitPerDayStandalone": 1805364,
+          "profitPerDayMarginalIfGeneratorAlreadyRunning": 1875936,
           "materials": [
             {
-              "id": "57513f9324597720a7128161",
-              "item": "Pack of Grand juice",
+              "id": "5448fee04bdc2dbc018b4567",
+              "item": "Bottle of water (0.6L)",
+              "count": 5,
+              "unitCost": 4290,
+              "subtotal": 21450,
+              "method": "Hideout craft: Nutrition Unit Lv3",
+              "methodType": "craft",
+              "buyLimit": null,
+              "taskUnlock": null
+            },
+            {
+              "id": "6389c6c7dbfd5e4b95197e68",
+              "item": "Aquapeps water purification tablets",
               "count": 1,
-              "unitCost": 40000,
-              "subtotal": 40000,
+              "unitCost": 32000,
+              "subtotal": 32000,
               "method": "Flea Market",
               "methodType": "flea",
               "buyLimit": null,
@@ -3017,18 +3365,18 @@
           ],
           "outputs": [
             {
-              "id": "60098b1705871270cd5352a1",
-              "item": "Emergency Water Ration",
-              "count": 2,
-              "unitPrice": 40000,
-              "gross": 80000,
-              "fee": 5199,
-              "net": 74801,
+              "id": "5c0fa877d174af02a012e1cf",
+              "item": "Aquamari water bottle with filter",
+              "count": 5,
+              "unitPrice": 28419,
+              "gross": 142095,
+              "fee": 10481,
+              "net": 131614,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 40000,
-              "avg24hPrice": 44727,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 28419,
+              "avg24hPrice": 28930,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ],
           "sellTo": "Flea Market"
@@ -3044,22 +3392,22 @@
             "durationSeconds": 11000,
             "durationHours": 3.06,
             "cyclesPerDay": 7.85,
-            "materialCostPerCycle": 171810,
-            "netRevenuePerCycle": 176391,
-            "profitPerCycleBeforeFuel": 4581,
-            "profitPerDayBeforeFuel": 35982,
-            "standaloneFuelCostPerDay": 67619,
-            "profitPerDayStandalone": -31637,
-            "profitPerDayMarginalIfGeneratorAlreadyRunning": 35982,
+            "materialCostPerCycle": 184900,
+            "netRevenuePerCycle": 181203,
+            "profitPerCycleBeforeFuel": -3697,
+            "profitPerDayBeforeFuel": -29038,
+            "standaloneFuelCostPerDay": 70572,
+            "profitPerDayStandalone": -99610,
+            "profitPerDayMarginalIfGeneratorAlreadyRunning": -29038,
             "materials": [
               {
                 "id": "59e3577886f774176a362503",
                 "item": "Pack of sugar",
                 "count": 2,
-                "unitCost": 60000,
-                "subtotal": 120000,
-                "method": "Hideout craft: Nutrition Unit Lv2",
-                "methodType": "craft",
+                "unitCost": 71000,
+                "subtotal": 142000,
+                "method": "Flea Market",
+                "methodType": "flea",
                 "buyLimit": null,
                 "taskUnlock": null
               },
@@ -3067,8 +3415,8 @@
                 "id": "5d1b33a686f7742523398398",
                 "item": "Canister with purified water",
                 "count": 1,
-                "unitCost": 51810,
-                "subtotal": 51810,
+                "unitCost": 42900,
+                "subtotal": 42900,
                 "method": "Hideout craft: Water Collector Lv3",
                 "methodType": "craft",
                 "buyLimit": null,
@@ -3080,15 +3428,15 @@
                 "id": "5d1b376e86f774252519444e",
                 "item": "Bottle of Fierce Hatchling moonshine",
                 "count": 1,
-                "unitPrice": 190000,
-                "gross": 190000,
-                "fee": 13609,
-                "net": 176391,
+                "unitPrice": 195000,
+                "gross": 195000,
+                "fee": 13797,
+                "net": 181203,
                 "sellTo": "Flea Market",
                 "methodType": "flea",
-                "lastLowPrice": 190000,
-                "avg24hPrice": 363996,
-                "updated": "2026-12-26T21:08:11.000Z"
+                "lastLowPrice": 195000,
+                "avg24hPrice": 289087,
+                "updated": "2026-12-27T01:08:09.000Z"
               }
             ],
             "sellTo": "Flea Market"
@@ -3101,22 +3449,22 @@
           "durationSeconds": 11000,
           "durationHours": 3.06,
           "cyclesPerDay": 7.85,
-          "materialCostPerCycle": 171810,
-          "netRevenuePerCycle": 176391,
-          "profitPerCycleBeforeFuel": 4581,
-          "profitPerDayBeforeFuel": 35982,
-          "standaloneFuelCostPerDay": 67619,
-          "profitPerDayStandalone": -31637,
-          "profitPerDayMarginalIfGeneratorAlreadyRunning": 35982,
+          "materialCostPerCycle": 184900,
+          "netRevenuePerCycle": 181203,
+          "profitPerCycleBeforeFuel": -3697,
+          "profitPerDayBeforeFuel": -29038,
+          "standaloneFuelCostPerDay": 70572,
+          "profitPerDayStandalone": -99610,
+          "profitPerDayMarginalIfGeneratorAlreadyRunning": -29038,
           "materials": [
             {
               "id": "59e3577886f774176a362503",
               "item": "Pack of sugar",
               "count": 2,
-              "unitCost": 60000,
-              "subtotal": 120000,
-              "method": "Hideout craft: Nutrition Unit Lv2",
-              "methodType": "craft",
+              "unitCost": 71000,
+              "subtotal": 142000,
+              "method": "Flea Market",
+              "methodType": "flea",
               "buyLimit": null,
               "taskUnlock": null
             },
@@ -3124,8 +3472,8 @@
               "id": "5d1b33a686f7742523398398",
               "item": "Canister with purified water",
               "count": 1,
-              "unitCost": 51810,
-              "subtotal": 51810,
+              "unitCost": 42900,
+              "subtotal": 42900,
               "method": "Hideout craft: Water Collector Lv3",
               "methodType": "craft",
               "buyLimit": null,
@@ -3137,15 +3485,15 @@
               "id": "5d1b376e86f774252519444e",
               "item": "Bottle of Fierce Hatchling moonshine",
               "count": 1,
-              "unitPrice": 190000,
-              "gross": 190000,
-              "fee": 13609,
-              "net": 176391,
+              "unitPrice": 195000,
+              "gross": 195000,
+              "fee": 13797,
+              "net": 181203,
               "sellTo": "Flea Market",
               "methodType": "flea",
-              "lastLowPrice": 190000,
-              "avg24hPrice": 363996,
-              "updated": "2026-12-26T21:08:11.000Z"
+              "lastLowPrice": 195000,
+              "avg24hPrice": 289087,
+              "updated": "2026-12-27T01:08:09.000Z"
             }
           ],
           "sellTo": "Flea Market"
@@ -3241,7 +3589,7 @@
           ],
           "input": "5d1b376e86f774252519444e Name",
           "inputItemId": "5d1b376e86f774252519444e",
-          "investmentCost": 171810,
+          "investmentCost": 184900,
           "investmentMethod": "Hideout craft: Booze Generator Lv1",
           "durationMinutes": 280,
           "expectedReturn": null,
@@ -3266,7 +3614,7 @@
           ],
           "input": "5c12613b86f7743bbe2c3f76 Name",
           "inputItemId": "5c12613b86f7743bbe2c3f76",
-          "investmentCost": 200000,
+          "investmentCost": 233333,
           "investmentMethod": "Flea Market",
           "durationMinutes": 320,
           "expectedReturn": null,
@@ -3285,10 +3633,10 @@
     "combinedDailyOperation": {
       "scenario": "50 GPU Bitcoin Farm + highest daily-profit Water Collector craft + highest daily-profit Booze Generator craft; generator fuel counted once",
       "bitcoinGpuCount": 50,
-      "waterCraft": "Emergency Water Ration x2",
+      "waterCraft": "Aquamari water bottle with filter x5",
       "boozeCraft": "Bottle of Fierce Hatchling moonshine x1",
-      "sharedFuelCostPerDay": 67619,
-      "netProfitPerDay": 1890614
+      "sharedFuelCostPerDay": 70572,
+      "netProfitPerDay": 2028129
     }
   }
 }
